@@ -1,0 +1,24 @@
+@import "../../../sass/variables";
+@import "../../../sass/mixin";
+
+.ecard-front {
+  .name.smaller-font {
+    font-size: 30px;
+  }
+
+  .name.smallest-font {
+    font-size: 25px;
+    word-wrap: break-word;
+    max-height: 62px;
+    overflow: hidden;
+    @include breakpoint-max(mobile-landscape) {
+      @media (orientation: landscape) {
+        max-height: 25vh;
+      }
+    }
+
+    @include breakpoint-max(mobile) {
+      max-height: 20vw;
+    }
+  }
+}

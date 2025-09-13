@@ -1,0 +1,131 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.embed {
+  .advertising {
+    .row-wrapper-upper {
+
+      @include breakpoint-max(ecard-max-width){
+        margin-top: 2vw;
+      }
+      .name {
+        @include breakpoint-max(ecard-max-width) {
+          font-size: 3.7vw;
+          margin-top: 10vw;
+          margin-left: 2vw;
+          margin-right: 2vw;
+        }
+      }
+
+      .contact {
+        @include breakpoint-max(ecard-max-width) {
+          font-size: 3.1vw;
+        }
+
+        .component {
+          @include breakpoint-max(ecard-max-width) {
+            margin: 2vw;
+            margin-top: 1.8vw;
+            margin-bottom: 1.8vw;
+            
+          }
+        }
+
+        .ecard-icon {
+          @include breakpoint-max(ecard-max-width) {
+            height: 3.2vw;
+            width: 3.2vw;
+          }
+        }
+
+        .phone-data{
+          @include breakpoint-max(ecard-max-width){
+            margin-right: 2vw;
+          }
+        }
+      }
+
+      .profession {
+        @include breakpoint-max(ecard-max-width) {
+          font-size: 3.1vw;
+          margin: 2vw;
+        }
+      }
+    }
+
+    .row-wrapper-lower {
+      .social-media-links {
+        @include breakpoint-max(ecard-max-width){
+          margin: 1vw;
+          margin-left: 3vw;
+          margin-right: 3vw;
+        }
+        .social-media-icon {
+          @include breakpoint-max(ecard-max-width) {
+            height: 6.2vw;
+            width: 6.2vw;
+            margin: 0.8vw;
+          }
+        }
+      }
+
+      .webpage-link {
+        @include breakpoint-max(ecard-max-width) {
+          font-size: 3.6vw;
+          margin-left: auto;
+          margin-right: 2vw;
+        }
+      }
+
+      
+    }
+
+    .logo-container {
+      @include breakpoint-max(ecard-max-width){
+        margin-right: 3vw;
+      }
+      .company-logo {
+        @include breakpoint-max(ecard-max-width) {
+          height: 28vw;
+        }
+      }
+    }
+  }
+
+  .ecard-main{
+    .ecard-front{
+      .custom-text{
+        @include breakpoint-max(ecard-max-width){
+          font-size: 3.8vw;
+        }
+
+        h2{
+          @include breakpoint-max(ecard-max-width){
+            margin: 0.6vw;
+          }
+        }
+
+        p{
+          @include breakpoint-max(ecard-max-width){
+            margin: 1.2vw;
+          }
+        }
+
+        .list{
+          @include breakpoint-max(ecard-max-width){
+            max-height: 10vw;
+            margin-left: 3vw;
+          }
+        }
+
+        li{
+          @include breakpoint-max(ecard-max-width){
+            margin-right: auto;
+            margin-left: 8vw;
+          }
+        }
+
+      }
+    }
+  }
+}

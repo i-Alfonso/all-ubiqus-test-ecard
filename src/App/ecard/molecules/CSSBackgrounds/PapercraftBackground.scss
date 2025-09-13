@@ -1,0 +1,1039 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+$originalThemePrimary: #b3e671;
+$originalThemeSecondary: #82a4e3;
+$originalThemeComp1: #52688f;
+$originalThemeComp2: #a2c4e0;
+
+$sweetThemePrimary: #fec8a7;
+$sweetThemeSecondary: #fceca5;
+$sweetThemeComp1: #b5eecb;
+$sweetThemeComp2: #cbc7fc;
+
+.ecard-background-papercraft {
+  background: #f5f5f5;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -5;
+
+  .shape0 {
+    height: 700px;
+    width: 300px;
+    position: relative;
+    margin-left: -300px;
+    margin-bottom: -700px;
+    left: 90px;
+    bottom: 150px;
+    transform: rotate(30deg);
+    z-index: 1;
+    box-shadow: 6px 0 8px rgba($color: #000000, $alpha: 0.3);
+    transition: transform 0.8s, left 0.8s;
+    @include breakpoint-max(mobile-landscape) {
+      left: 15vw;
+    }
+  }
+
+  .shape0.left {
+    transform: rotate(-30deg);
+    left: 560px;
+    margin-left: 0;
+    margin-right: -700px;
+    box-shadow: -6px 0 8px rgba($color: #000000, $alpha: 0.3);
+    @include breakpoint-max(mobile-landscape) {
+      left: 85vw;
+    }
+  }
+
+  .shape0.original {
+    background-color: $originalThemePrimary;
+  }
+
+  .shape0.sweet {
+    background-color: $sweetThemePrimary;
+  }
+
+  .shape1 {
+    position: relative;
+    height: 600px;
+    width: 200px;
+    margin-left: -200px;
+    margin-bottom: -600px;
+    top: -280px;
+    left: 320px;
+    z-index: 0;
+    transform: rotate(60deg);
+    box-shadow: 6px 0 8px rgba($color: #000000, $alpha: 0.2);
+    @include breakpoint-max(mobile-landscape) {
+      left: 47vw;
+    }
+    @include breakpoint-max(mobile) {
+      top: -28vh;
+    }
+  }
+
+  .shape1.left {
+    margin-left: 0;
+    margin-right: -200px;
+    transform: rotate(-60deg);
+    box-shadow: -6px 0 8px rgba($color: #000000, $alpha: 0.2);
+    @include breakpoint-max(mobile-landscape) {
+      left: 53vw;
+    }
+  }
+
+  .shape1.original {
+    background-color: $originalThemeSecondary;
+  }
+
+  .shape1.sweet {
+    background-color: $sweetThemeSecondary;
+  }
+
+  .shape2 {
+    position: relative;
+    height: 500px;
+    margin-left: -200px;
+    margin-bottom: -500px;
+    top: 0;
+    left: 150px;
+    width: 200px;
+    z-index: -1;
+    transform: rotate(-30deg);
+    box-shadow: 6px 0 8px rgba($color: #000000, $alpha: 0.2);
+    transition: transform 0.8s, left 0.8s ease-out;
+
+    @include breakpoint-max(mobile) {
+      top: 55vh;
+      left: 30vw;
+    }
+  }
+
+  .shape2.left {
+    margin-left: 0;
+    margin-right: -200px;
+    transform: rotate(30deg);
+    box-shadow: -6px 0 8px rgba($color: #000000, $alpha: 0.2);
+    left: 515px;
+    @include breakpoint-max(mobile-landscape) {
+      left: 82vw;
+    }
+
+    @include breakpoint-max(mobile) {
+      left: 70vw;
+    }
+  }
+
+  .shape2.original {
+    background-color: $originalThemeComp1;
+  }
+
+  .shape2.sweet {
+    background-color: $sweetThemeComp1;
+  }
+
+  .shape3 {
+    position: relative;
+    height: 650px;
+    width: 150px;
+    margin-bottom: -650px;
+    margin-left: -150px;
+    z-index: -2;
+    transform: rotate(-33deg);
+    left: 250px;
+    top: 0;
+    box-shadow: 6px 0 8px rgba($color: #000000, $alpha: 0.2);
+    transition: transform 0.8s, top 0.8s ease-out, left 0.8s ease-out,
+      height 1.2s, width 1.2s, margin-bottom 0.8s, margin-left 0.8s;
+    @include breakpoint-max(mobile-landscape) {
+      top: -42vh;
+      height: 300vh;
+      left: 40vw;
+      margin-bottom: -300vh;
+    }
+    @include breakpoint-max(mobile) {
+      top: 40vh;
+      left: 45vw;
+      height: 650px;
+      margin-bottom: -650px;
+    }
+  }
+
+  .shape3.left {
+    margin-left: 0;
+    margin-right: -150px;
+    left: 410px;
+    box-shadow: -6px 0 8px rgba($color: #000000, $alpha: 0.2);
+    transform: rotate(33deg);
+    @include breakpoint-max(mobile-landscape) {
+      left: 60vw;
+    }
+    @include breakpoint-max(mobile) {
+      left: 55vw;
+    }
+  }
+
+  .shape3.original {
+    background-color: $originalThemeComp2;
+  }
+
+  .shape3.sweet {
+    background-color: $sweetThemeComp2;
+  }
+
+  .shape4 {
+    position: relative;
+    height: 300px;
+    width: 200px;
+    left: 500px;
+    top: -200px;
+    transform: rotate(-60deg);
+    transition: left 0.8s;
+    box-shadow: -6px 0 8px rgba($color: #000000, $alpha: 0.2);
+    @include breakpoint-max(mobile-landscape) {
+      left: 83vw;
+    }
+    @include breakpoint-max(mobile) {
+      top: -22vh;
+      left: 90vw;
+      transform: rotate(-40deg);
+    }
+  }
+
+  .shape4.left {
+    transform: rotate(60deg);
+    left: -50px;
+    box-shadow: 6px 0 8px rgba($color: #000000, $alpha: 0.2);
+    @include breakpoint-max(mobile) {
+      left: -40vw;
+      top: -22vh;
+      transform: rotate(40deg);
+    }
+  }
+
+  .shape4.original {
+    background-color: $originalThemePrimary;
+  }
+
+  .shape4.sweet {
+    background-color: $sweetThemePrimary;
+  }
+}
+
+.ecard-background-papercraft.flipped-bg {
+  .shape0 {
+    left: 80px;
+    bottom: 150px;
+    transform: rotate(15deg);
+    transition: transform 0.8s, left 0.8s;
+    @include breakpoint-max(mobile-landscape) {
+      left: 21vw;
+    }
+  }
+
+  .shape0.left {
+    transform: rotate(-15deg);
+    left: 570px;
+    @include breakpoint-max(mobile-landscape) {
+      left: 87vw;
+    }
+
+    @include breakpoint-max(mobile) {
+      left: 80vw;
+    }
+  }
+  .shape2 {
+    left: 130px;
+    transform: rotate(-25deg);
+    transition: transform 0.8s, left 0.8s ease-out;
+    @include breakpoint-max(mobile-landscape) {
+      left: 25vw;
+    }
+    @include breakpoint-max(mobile) {
+      left: 10vw;
+    }
+  }
+
+  .shape2.left {
+    transform: rotate(25deg);
+    left: 520px;
+    @include breakpoint-max(mobile-landscape) {
+      left: 82vw;
+    }
+
+    @include breakpoint-max(mobile) {
+      left: 87vw;
+    }
+  }
+
+  .shape3 {
+    transform: rotate(-85deg);
+    left: 500px;
+    top: 60px;
+    transition: transform 0.8s, top 0.8s ease-out, left 0.8s ease-out,
+      height 1.2s, width 1.2s, margin-bottom 0.8s, margin-left 0.8s;
+    @include breakpoint-max(mobile-landscape) {
+      top: -42vh;
+      height: 300vh;
+      left: 80vw;
+      margin-bottom: -300vh;
+    }
+    @include breakpoint-max(mobile) {
+      margin-bottom: -650px;
+      height: 650px;
+      top: 55vh;
+      width: 250px;
+      margin-left: -250px;
+    }
+  }
+
+  .shape3.left {
+    transform: rotate(85deg);
+    left: 110px;
+    @include breakpoint-max(mobile) {
+      left: 80vw;
+    }
+  }
+
+  .shape4 {
+    @include breakpoint-max(mobile-landscape) {
+      left: 88vw;
+    }
+
+    @include breakpoint-max(mobile) {
+      transform: rotate(-40deg);
+      top: -22vh;
+      left: 90vw;
+    }
+  }
+
+  .shape4.left {
+    @include breakpoint-max(mobile-landscape) {
+      left: 0vw;
+    }
+
+    @include breakpoint-max(mobile) {
+      transform: rotate(40deg);
+      left: -40vw;
+    }
+  }
+}
+
+.papercraft-layout {
+  .personal {
+    .name {
+      max-width: 400px;
+      text-align: right;
+    }
+  }
+  .personal-back {
+    .column-wrapper {
+      margin-top: 120px;
+      margin-bottom: auto;
+    }
+    .social-media-links {
+      position: absolute;
+      flex-direction: column;
+      display: flex;
+      right: 0;
+      top: 0;
+      margin-right: 10px;
+      margin-top: 10px;
+    }
+    .contact {
+      max-width: 450px;
+      margin-bottom: 0;
+      margin-right: 150px;
+
+      @include breakpoint-max(mobile) {
+        margin-top: auto;
+        margin-right: 20vw;
+      }
+
+      .email {
+        margin-top: 5px;
+        margin-bottom: 5px;
+        .emailto {
+          margin-right: auto;
+          margin-left: 0;
+          max-width: fit-content;
+        }
+      }
+
+      .phone {
+        flex-wrap: wrap-reverse;
+        max-width: 400px;
+        margin-bottom: 0;
+        margin-top: 0;
+        .phone-data {
+          margin-right: auto;
+          margin-top: 5px;
+          margin-bottom: 5px;
+          margin-left: 0;
+        }
+      }
+    }
+  }
+}
+
+.papercraft-layout.left {
+  .personal {
+    align-items: flex-start;
+    .name {
+      max-width: 400px;
+      text-align: left;
+      @include breakpoint-max(mobile-landscape) {
+        @media (orientation: landscape) {
+
+          max-width: 60vw;
+        }
+      }
+      @include breakpoint-max(mobile) {
+        max-width: 80vw;
+      }
+    }
+
+    .profession {
+      align-items: flex-start;
+    }
+  }
+  .personal-back {
+    .column-wrapper {
+      margin-top: 120px;
+      margin-bottom: auto;
+    }
+    .contact {
+      max-width: 450px;
+      margin-bottom: 0;
+      margin-left: auto;
+      margin-right: 0;
+      display: flex;
+      flex-direction: column;
+
+      .address {
+        a {
+          margin: 0;
+          margin-left: auto;
+          text-align: right;
+        }
+      }
+
+      @include breakpoint-max(mobile) {
+        margin-right: 0;
+        margin-left: auto;
+        margin-bottom: 15vh;
+      }
+
+      .component {
+        margin: 5px;
+        margin-right: 15px;
+      }
+
+      .email {
+        a {
+          margin-right: 0;
+          margin-left: auto;
+        }
+      }
+
+      .phone {
+        margin-left: auto;
+        flex-wrap: wrap-reverse;
+        max-width: 400px;
+        margin-bottom: 0;
+        margin-top: 0;
+        .phone-data {
+          margin-right: 0;
+          margin-top: 5px;
+          margin-bottom: 5px;
+          margin-left: auto;
+        }
+      }
+
+      .address {
+        @include breakpoint-max(mobile) {
+          text-align: right;
+          max-width: 90vw;
+        }
+      }
+    }
+  }
+
+  .social-media-links {
+    position: absolute;
+    flex-direction: column;
+    align-items: flex-start;
+    display: flex;
+    left: 0;
+    width: fit-content;
+    top: 0;
+    margin-left: 10px;
+    margin-top: 10px;
+  }
+}
+
+.print-container-personal {
+  .papercraft {
+    z-index: -4;
+
+    .front-print-shape0 {
+      z-index: -3;
+      position: relative;
+      width: 7cm;
+      height: 2.5cm;
+      margin-left: -7cm;
+      margin-bottom: -2.5cm;
+      top: -1cm;
+      left: 5cm;
+      transform: rotate(-30deg);
+      box-shadow: 6px 0 8px rgba($color: #000000, $alpha: 0.3);
+    }
+
+    .front-print-shape1 {
+      z-index: -2;
+      position: relative;
+      width: 7cm;
+      height: 3cm;
+      margin-left: -7cm;
+      margin-bottom: -3cm;
+      left: 12.2cm;
+      top: 3.5cm;
+      transform: rotate(-50deg);
+      box-shadow: -6px 0 8px rgba($color: #000000, $alpha: 0.3);
+    }
+
+    .front-print-shape2 {
+      z-index: -1;
+      position: relative;
+      width: 7cm;
+      height: 3cm;
+      margin-left: -7cm;
+      margin-bottom: -3cm;
+      left: 12.8cm;
+      top: 3.5cm;
+      transform: rotate(-60deg);
+      box-shadow: -6px 0 8px rgba($color: #000000, $alpha: 0.3);
+    }
+
+    .front-print-shape0.original {
+      background-color: $originalThemePrimary;
+    }
+
+    .front-print-shape1.original {
+      background-color: $originalThemeSecondary;
+    }
+
+    .front-print-shape2.original {
+      background-color: $originalThemeComp1;
+    }
+
+    .front-print-shape0.sweet {
+      background-color: $sweetThemePrimary;
+    }
+
+    .front-print-shape1.sweet {
+      background-color: $sweetThemeSecondary;
+    }
+
+    .front-print-shape2.sweet {
+      background-color: $sweetThemeComp1;
+    }
+
+    .back-print-shape0 {
+      position: relative;
+      z-index: -3;
+      width: 8cm;
+      height: 10cm;
+      margin-left: -8cm;
+      margin-bottom: -10cm;
+      top: -5cm;
+      left: 4.8cm;
+      transform: rotate(25deg);
+      box-shadow: 6px 0 8px rgba($color: #000000, $alpha: 0.3);
+    }
+
+    .back-print-shape1 {
+      z-index: -2;
+      position: relative;
+      width: 10cm;
+      height: 3cm;
+      margin-left: -10cm;
+      margin-bottom: -3cm;
+      left: 9cm;
+      top: 4.2cm;
+      transform: rotate(2deg);
+      box-shadow: -6px 0 8px rgba($color: #000000, $alpha: 0.3);
+    }
+
+    .back-print-shape2 {
+      z-index: -1;
+      position: relative;
+      width: 7cm;
+      height: 3cm;
+      margin-left: -7cm;
+      margin-bottom: -3cm;
+      left: 13.2cm;
+      top: 3.5cm;
+      transform: rotate(-60deg);
+      box-shadow: -6px 0 8px rgba($color: #000000, $alpha: 0.3);
+    }
+
+    .back-print-shape0.original {
+      background-color: $originalThemePrimary;
+    }
+
+    .back-print-shape1.original {
+      background-color: $originalThemeSecondary;
+    }
+
+    .back-print-shape2.original {
+      background-color: $originalThemeComp1;
+    }
+
+    .back-print-shape0.sweet {
+      background-color: $sweetThemePrimary;
+    }
+
+    .back-print-shape1.sweet {
+      background-color: $sweetThemeSecondary;
+    }
+
+    .back-print-shape2.sweet {
+      background-color: $sweetThemeComp1;
+    }
+  }
+  .papercraft.original {
+    overflow: hidden;
+    background-color: #f5f5f5;
+  }
+  .papercraft.sweet {
+    overflow: hidden;
+    background-color: #f5f5f5;
+  }
+}
+.ecard-container.disabled-animation {
+  .papercraft-layout {
+    transition: none;
+    right: 0;
+    @include breakpoint-max(mobile-landscape) {
+      @media (orientation: landscape) {
+        overflow: hidden;
+        right: 58px;
+      }
+    }
+
+    @include breakpoint-max(mobile) {
+      overflow: visible;
+      right: 0;
+    }
+
+    .ecard-background-papercraft * {
+      transition: none;
+    }
+  }
+}
+
+.embed {
+  .ecard-background-papercraft {
+    //-----------Background responsive for embed-------------------
+    .shape0.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 85%;
+      }
+      @include breakpoint-max(mobile) {
+        left: 90%;
+      }
+    }
+
+    .shape1.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 50%;
+      }
+
+      @include breakpoint-max(mobile) {
+        left: 65%;
+        top: -65vw;
+      }
+    }
+
+    .shape2.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 80%;
+      }
+
+      @include breakpoint-max(mobile) {
+        top: -20vw;
+      }
+    }
+
+    .shape3.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 55%;
+        top: 20vw;
+        height: 520px;
+        margin-bottom: -520px;
+      }
+
+      @include breakpoint-max(mobile) {
+        left: 55%;
+        height: 500px;
+        margin-bottom: -500px;
+      }
+    }
+
+    .shape4.left {
+      @include breakpoint-max(mobile) {
+        top: -28vw;
+        left: -35%;
+      }
+    }
+
+    .shape0.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 15%;
+      }
+      @include breakpoint-max(mobile) {
+        left: 10%;
+      }
+    }
+
+    .shape1.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 50%;
+      }
+
+      @include breakpoint-max(mobile) {
+        left: 45%;
+        top: -65vw;
+      }
+    }
+
+    .shape2.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 20%;
+      }
+
+      @include breakpoint-max(mobile) {
+        top: -20vw;
+      }
+    }
+
+    .shape3.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 40%;
+        height: 520px;
+        margin-bottom: -520px;
+        top: 20vw;
+      }
+
+      @include breakpoint-max(mobile) {
+        left: 55%;
+        height: 500px;
+        margin-bottom: -500px;
+      }
+    }
+
+    .shape4.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 80%;
+      }
+      @include breakpoint-max(mobile) {
+        top: -28vw;
+        left: 90%;
+      }
+    }
+  }
+
+  .flipped-bg {
+    .shape3.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 28%;
+        top: 14vw;
+      }
+      @include breakpoint-max(mobile) {
+        left: 55%;
+        top: 18vw;
+      }
+    }
+
+    .shape4.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: -8%;
+      }
+      @include breakpoint-max(mobile) {
+        left: -40%;
+      }
+    }
+
+    .shape3.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 72%;
+        top: 18vw;
+      }
+
+      @include breakpoint-max(mobile) {
+        top: 20vw;
+        left: 80%;
+      }
+    }
+  }
+
+  //-----------Layout responsive for embed-------------------------
+
+  .papercraft-layout.left {
+    .ecard-back {
+      .column-wrapper {
+        @include breakpoint-max(mobile) {
+          margin-top: auto;
+          margin-bottom: 4vw;
+        }
+      }
+
+      .contact {
+        @include breakpoint-max(mobile) {
+          margin-bottom: 0;
+        }
+
+        .component {
+          @include breakpoint-max(mobile) {
+            margin: 1vw;
+          }
+        }
+        .email {
+          a {
+            @include breakpoint-min(mobile) {
+              margin-right: 0;
+              margin-left: auto;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .papercraft-layout.right {
+    .ecard-back {
+      .column-wrapper {
+        @include breakpoint-max(mobile) {
+          margin-top: auto;
+          margin-bottom: 4vw;
+        }
+      }
+
+      .contact {
+        @include breakpoint-max(mobile) {
+          margin-bottom: 0;
+        }
+
+        .component {
+          @include breakpoint-max(mobile) {
+            margin: 1vw;
+          }
+        }
+      }
+    }
+  }
+}
+
+.embed {
+  .ecard-background-papercraft {
+    //-----------Background responsive for embed-------------------
+    .shape0.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 85%;
+      }
+      @include breakpoint-max(mobile) {
+        left: 90%;
+      }
+    }
+
+    .shape1.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 50%;
+      }
+
+      @include breakpoint-max(mobile) {
+        left: 65%;
+        top: -65vw;
+      }
+    }
+
+    .shape2.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 80%;
+      }
+
+      @include breakpoint-max(mobile) {
+        top: -20vw;
+      }
+    }
+
+    .shape3.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 55%;
+        top: 20vw;
+        height: 520px;
+        margin-bottom: -520px;
+      }
+
+      @include breakpoint-max(mobile) {
+        left: 55%;
+        height: 500px;
+        margin-bottom: -500px;
+      }
+    }
+
+    .shape4.left {
+      @include breakpoint-max(mobile) {
+        top: -28vw;
+        left: -35%;
+      }
+    }
+
+    .shape0.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 15%;
+      }
+      @include breakpoint-max(mobile) {
+        left: 10%;
+      }
+    }
+
+    .shape1.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 50%;
+      }
+
+      @include breakpoint-max(mobile) {
+        left: 45%;
+        top: -65vw;
+      }
+    }
+
+    .shape2.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 20%;
+      }
+
+      @include breakpoint-max(mobile) {
+        top: -20vw;
+      }
+    }
+
+    .shape3.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 40%;
+        height: 520px;
+        margin-bottom: -520px;
+        top: 20vw;
+      }
+
+      @include breakpoint-max(mobile) {
+        left: 55%;
+        height: 500px;
+        margin-bottom: -500px;
+      }
+    }
+
+    .shape4.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 80%;
+      }
+      @include breakpoint-max(mobile) {
+        top: -28vw;
+        left: 90%;
+      }
+    }
+  }
+
+  .flipped-bg {
+    .shape3.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: 28%;
+        top: 14vw;
+      }
+      @include breakpoint-max(mobile) {
+        left: 55%;
+        top: 18vw;
+      }
+    }
+
+    .shape4.left {
+      @include breakpoint-max(mobile-landscape) {
+        left: -8%;
+      }
+      @include breakpoint-max(mobile) {
+        left: -40%;
+      }
+    }
+
+    .shape3.right {
+      @include breakpoint-max(mobile-landscape) {
+        left: 72%;
+        top: 18vw;
+      }
+
+      @include breakpoint-max(mobile) {
+        top: 20vw;
+        left: 80%;
+      }
+    }
+  }
+
+  //-----------Layout responsive for embed-------------------------
+
+  .papercraft-layout.left {
+    .ecard-back {
+      .column-wrapper {
+        @include breakpoint-max(mobile) {
+          margin-top: auto;
+          margin-bottom: 4vw;
+        }
+      }
+
+      .contact {
+        @include breakpoint-max(mobile) {
+          margin-bottom: 0;
+        }
+
+        .component {
+          @include breakpoint-max(mobile) {
+            margin: 1vw;
+          }
+        }
+        .email {
+          a {
+            @include breakpoint-min(mobile) {
+              margin-right: 0;
+              margin-left: auto;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .papercraft-layout.right {
+    .ecard-back {
+      .column-wrapper {
+        @include breakpoint-max(mobile) {
+          margin-top: auto;
+          margin-bottom: 4vw;
+        }
+      }
+
+      .contact {
+        @include breakpoint-max(mobile) {
+          margin-bottom: 0;
+        }
+
+        .component {
+          @include breakpoint-max(mobile) {
+            margin: 1vw;
+          }
+        }
+      }
+    }
+  }
+}

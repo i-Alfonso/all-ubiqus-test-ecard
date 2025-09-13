@@ -1,0 +1,333 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+$originalThemeGrad1Color: #ffe2a4;
+$originalThemeGrad2Color: #ffaac2;
+$originalThemeGrad3Color: #cae5f3;
+$col: #def1f8;
+$originalThemeBGColor: rgb(222, 241, 248);
+
+$vividThemeGrad1Color: rgb(199, 221, 247);
+$vividThemeGrad2Color: rgb(208, 184, 245);
+$vividThemeGrad3Color: rgb(182, 245, 243);
+$vividThemeBGColor: rgb(185, 250, 248);
+
+.ecard-background-gradient {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+
+  .shape0 {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    z-index: -3;
+    @include breakpoint-max(mobile) {
+      height: 120vh;
+    }
+  }
+
+  .shape1 {
+    aspect-ratio: 1/1;
+    margin-left: -800px;
+    margin-bottom: -800px;
+    position: relative;
+    left: 1040px;
+    top: -420px;
+    z-index: -2;
+
+    @include breakpoint-max(mobile-landscape) {
+      left: 145vw;
+      top: -80vh;
+    }
+    @include breakpoint-max(mobile) {
+      left: 130vw;
+      top: -40vh;
+    }
+  }
+
+  .shape2 {
+    aspect-ratio: 1/1;
+    position: relative;
+    top: -20px;
+    left: 1040px;
+    margin-left: -800px;
+    margin-bottom: -800px;
+    z-index: -2;
+
+    @include breakpoint-max(mobile-landscape) {
+      left: 150vw;
+      top: -5vh;
+    }
+    @include breakpoint-max(mobile) {
+      left: 190vw;
+      top: -40vh;
+    }
+  }
+
+  .shape3 {
+    position: relative;
+    margin-left: -800px;
+    margin-top: -800px;
+    left: 210px;
+    top: 800px;
+    z-index: -1;
+    transform: rotate(140deg);
+    @include breakpoint-max(mobile-landscape) {
+      left: 40vw;
+    }
+    @include breakpoint-max(mobile) {
+      top: 340vw;
+      left: 80vw;
+    }
+  }
+}
+  
+.left {
+  .ecard-background-gradient {
+    .shape0 {
+      @include breakpoint-max(mobile-landscape){
+        width: 100vw;
+        left: -58px;
+      }
+      @include breakpoint-max(mobile){
+        left: 0;
+      }
+
+    }
+    .shape1 {
+      left: 400px;
+
+      @include breakpoint-max(mobile-landscape) {
+        left: 85vw;
+        top: -80vh;
+      }
+      @include breakpoint-max(mobile) {
+        left: 180vw;
+        top: -40vh;
+      }
+    }
+
+    .shape2 {
+      left: 400px;
+
+      @include breakpoint-max(mobile-landscape) {
+        left: 80vw;
+        top: -5vh;
+      }
+      @include breakpoint-max(mobile) {
+        left: 100vw;
+        top: -40vh;
+      }
+    }
+
+    .shape3 {
+      left: 1100px;
+      top: 1000px;
+
+      transform: rotate(50deg);
+      @include breakpoint-max(mobile-landscape) {
+        left: 170vw;
+      }
+      @include breakpoint-max(mobile) {
+        top: 340vw;
+        left: 230vw;
+      }
+    }
+  }
+}
+
+.right{
+  .personal{
+    .name{
+      text-align: right;
+    }
+
+    .profession-occupation{
+      text-align: right;
+    }
+  }
+}
+
+.gradient-layout.left {
+  .personal {
+    align-items: flex-start;
+    .name {
+      text-align: left;
+    }
+  }
+
+  .profession {
+    align-items: flex-start;
+  }
+
+  .personal-back {
+    .contact{
+      display: flex;
+      flex-direction: column;
+      margin-right: 0;
+      margin-left: auto;
+
+      @include breakpoint-max(mobile){
+        margin-right: 0;
+        margin-left: auto;
+      }
+
+      .component {
+        margin: 5px;
+        margin-right: 15px;
+      }
+
+      .email {
+        .emailto {
+          @include breakpoint-min(mobile-landscape){
+            margin-right: 0;
+            margin-left: auto;
+          }
+          @include breakpoint-max(mobile){
+            margin-right: 0;
+            margin-left: auto;
+          }
+        }
+      }
+
+      .phone {
+        .mobile {
+          @include breakpoint-min(mobile-landscape) {
+            margin-right: 0;
+            margin-left: 15px;
+          }
+
+          @include breakpoint-max(mobile){
+            margin-right: 0;
+            margin-left: auto;
+          }
+        }
+
+        .static {
+          @include breakpoint-min(mobile-landscape) {
+            margin-right: 0;
+            margin-left: auto;
+          }
+
+          @include breakpoint-max(mobile){
+            margin-right: 0;
+            margin-left: auto;
+          }
+        }
+      }
+
+      .address{
+        text-align: right;
+        @include breakpoint-max(mobile){
+          max-width: 90vw;
+        }
+
+      }
+    }
+  }
+}
+
+.gradient{
+  overflow: hidden;
+
+  .front-print-shape0{
+    z-index: -1;
+    width: 10cm;
+    height: 10cm;
+    position: relative;
+    left: 12cm;
+    top: -5.8cm;
+    margin-left: -10cm;
+    margin-bottom: -10cm;
+  }
+
+  .front-print-shape1{
+    z-index: -2;
+    width: 10cm;
+    height: 10cm;
+    position: relative;
+    left: 12cm;
+    top: -1cm;
+    margin-left: -10cm;
+    margin-bottom: -10cm;
+  }
+
+  .front-print-shape2{
+    z-index: -3;
+    width: 20cm;
+    height: 20cm;
+    position: relative;
+    left: 15cm;
+    top: -7cm;
+    margin-left: -20cm;
+    margin-bottom: -20cm;
+  }
+
+  .back-print-shape0{
+    z-index: -1;
+    width: 10cm;
+    height: 10cm;
+    position: relative;
+    left: 5.5cm;
+    top: -5cm;
+    margin-left: -10cm;
+    margin-bottom: -10cm;
+  }
+
+  .back-print-shape1{
+    z-index: -2;
+    width: 10cm;
+    height: 10cm;
+    position: relative;
+    left: 5.5cm;
+    top: 0.5cm;
+    margin-left: -10cm;
+    margin-bottom: -10cm;
+  }
+
+  .back-print-shape2{
+    z-index: -3;
+    width: 20cm;
+    height: 20cm;
+    position: relative;
+    left: 20cm;
+    top: -7cm;
+    margin-left: -20cm;
+    margin-bottom: -20cm;
+  }
+}
+
+.ecard-container.disabled-animation{
+  .gradient-layout{
+    transition: none;
+    right: 0;
+    @include breakpoint-max(mobile-landscape){
+      @media (orientation: landscape){
+        overflow: hidden;
+        right: 58px;
+      }
+    }
+
+    @include breakpoint-max(mobile){
+      overflow: visible;
+      right: 0;
+    }
+
+    .ecard-background-gradient * {
+      transition: none;
+    }
+  }
+}
+
+.embed{
+  .ecard-background-gradient{
+    .shape0{
+      @include breakpoint-max(mobile){
+        height: 100%;
+      }
+    }
+  }
+}

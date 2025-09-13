@@ -1,0 +1,177 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.ecard-container {
+  .envelope-layout {
+    .ecard-back {
+      
+      z-index: -1;
+      transform: rotate(0);
+      width: 90%;
+      left: 0;
+      transition: left 0.8s, bottom 0.8s, z-index 0s;
+
+
+      @include breakpoint-max(mobile){
+        width: 100%;
+        height: 90%;
+        bottom: -5%;
+      }
+
+      .component {
+        @include breakpoint-min(mobile-big){
+          font-size: 18px;
+        }
+        
+      }
+
+      .logo-container{
+        margin-bottom: 10px;
+      }
+
+      .social-media-links{
+        margin-top: 3vh;
+        margin-bottom: 3vh;
+      }
+
+      .upper-data-wrapper{
+        margin-bottom: auto;
+        margin-top: 0;
+      }
+      .lower-data-wrapper{
+        .contact{
+          @include breakpoint-max(mobile){
+            margin-top: auto;
+          }
+        }
+      }
+    }
+
+    .ecard-front {
+      overflow: hidden;
+      z-index: 1;
+      .component {
+        left: -2%;
+        transition: left 0.8s, top 0.8s;
+        position: relative;
+
+        @include breakpoint-max(mobile){
+          transition: left 0.8s, top 0.8s;
+          left: 0;
+          top: 5%;
+        }
+      }
+    }
+  }
+
+  .ecard-background-envelope {
+    background: transparent;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    
+
+    .shape0 {
+      background-image: radial-gradient(rgb(244, 244, 244), rgb(231, 231, 231));
+      height: 100%;
+      width: 100%;
+      left: 0;
+      position: relative;
+      z-index: 1;
+      transition: left 0.8s, clip-path 0.4s, bottom 0.8s;
+      clip-path: polygon(0% -1%, 98% -1%, 90% 50%, 98% 101%, 0% 101%);
+
+      @include breakpoint-max(mobile){
+        clip-path: polygon(0% 100%, 0% 0%, 50% 10%, 100% 0%, 100% 100%);
+        bottom: 0;
+      }
+    }
+
+    .shape1 {
+      background-color: #000000;
+      position: relative;
+      top: -100%;
+      height: 100%;
+      width: 100%;
+      z-index: 0;
+      left: 2%;
+      filter: opacity(0.2);
+      clip-path: polygon(0% -1%, 98% -1%, 90% 50%, 98% 101%, 0% 101%);
+      transition: left 0.8s, clip-path 0.4s, top 0.8s;
+
+      @include breakpoint-max(mobile){
+        clip-path: polygon(0% 100%, 0% 0%, 50% 10%, 100% 0%, 100% 100%);
+        left: auto;
+        top: -102%;
+
+      }
+    }
+
+    #tsparticles {
+      position: absolute;
+      z-index: -2;
+    }
+  }
+
+  .ecard-background-envelope.flipped-bg {
+    .shape0 {
+      left: -90%;
+      transition: left 0.8s, clip-path 0.8s, bottom 0.8s;
+
+      @include breakpoint-max(mobile-landscape){
+        left: -82%;
+      }
+      @include breakpoint-max(mobile){
+        width: 100%;
+        bottom: -80%;
+        left: 0;
+      }
+
+
+    }
+
+    .shape1 {
+      transition: left 0.8s, top 0.8s;
+      left: -88%;
+
+      @include breakpoint-max(mobile-landscape){
+        left: -80%;
+      }
+
+      @include breakpoint-max(mobile){
+        left: 0;
+        width: 100%;
+        top: -22%;
+      }
+
+
+    }
+  }
+}
+
+.alternate {
+  .envelope-layout {
+    .ecard-back {
+      left: 10%;
+      transition: left 0.8s, bottom 0.8s, z-index 1.5s;
+      z-index: 1;
+
+      @include breakpoint-max(mobile){
+        left: auto;
+        bottom: 4%;
+      }
+    }
+    .ecard-front {
+      .component {
+        left: -92%;  
+        transition: left 0.8s, top 0.8s;
+
+        @include breakpoint-max(mobile){
+          transition: left 0.8s, top 0.8s;
+          left: auto;
+          top: 92%
+        }
+      }
+    }
+  }
+}

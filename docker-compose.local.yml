@@ -1,0 +1,24 @@
+##
+# Operational services to run the application in your local environment.
+##
+version: '3.1'
+
+services:
+  # Container to run Nginx
+  web:
+    build:
+      network: host
+      context: .
+      target: prod-build-from-host
+    hostname: "ecard.ubiqusme.local"
+    container_name: "web_ecard_ubiqusme_local"
+    networks:
+      - service-tier
+    environment:
+      VIRTUAL_HOST: "ecard.ubiqusme.local"
+      LETSENCRYPT_HOST: "ecard.ubiqusme.local"
+
+networks:
+  service-tier:
+      name: service-tier
+      external: true

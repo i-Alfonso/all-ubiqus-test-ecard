@@ -1,0 +1,85 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.embed {
+  .enterprise {
+    .lower-data-wrapper {
+      @include breakpoint-max(ecard-max-width) {
+        margin-bottom: 10vw;
+      }
+    }
+    .lower-data-wrapper,
+    .upper-data-wrapper {
+      .logo-container {
+        .company-logo {
+          @include breakpoint-max(ecard-max-width) {
+            height: 15vw;
+          }
+        }
+      }
+
+      .profession {
+        @include breakpoint-max(ecard-max-width) {
+          font-size: 3.1vw;
+        }
+      }
+
+      .name {
+        @include breakpoint-max(ecard-max-width) {
+          font-size: 3.7vw;
+        }
+      }
+
+      .contact {
+        @include breakpoint-max(ecard-max-width) {
+          font-size: 3.1vw;
+        }
+
+        .component {
+          @include breakpoint-max(ecard-max-width) {
+            margin: 2vw;
+            margin-top: 1.8vw;
+            margin-bottom: 1.8vw;
+          }
+        }
+
+        .phone-data {
+          @include breakpoint-max(ecard-max-width) {
+            margin-right: 2vw;
+          }
+        }
+      }
+
+      .ecard-icon {
+        @include breakpoint-max(ecard-max-width) {
+          height: 3.2vw;
+          width: 3.2vw;
+        }
+      }
+    }
+
+    .logo-container {
+      .company-logo {
+        @include breakpoint-max(ecard-max-width) {
+          height: 31vw;
+        }
+      }
+    }
+
+    .webpage-link {
+      @include breakpoint-max(ecard-max-width) {
+        font-size: 3.8vw;
+      }
+    }
+
+    .social-media-links {
+      .social-media-icon {
+        @include breakpoint-max(ecard-max-width) {
+          height: 6.2vw;
+          width: 6.2vw;
+          margin: 0.8vw;
+        }
+      }
+    }
+  }
+}

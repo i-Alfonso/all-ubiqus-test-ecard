@@ -1,0 +1,101 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.enterprise {
+  justify-content: space-between;
+
+  .logo-container {
+    display: flex;
+    margin: auto;
+
+    @include breakpoint-max(mobile){
+      margin-bottom: 10vh;
+    }
+
+    .company-logo {
+      height: 200px;
+    }
+  }
+
+  .organization-info {
+    text-align: center;
+    font-weight: bolder;
+  }
+
+  .webpage-link {
+    margin-top: auto;
+    font-size: 24px;
+  }
+
+  .social-media-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    .social-media-icon {
+      height: 40px;
+      width: 40px;
+      margin: 5px;
+    }
+  }
+
+  .lower-data-wrapper,
+  .upper-data-wrapper {
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+
+    .logo-container {
+      display: inline;
+      margin: 10px;
+
+      width: fit-content;
+
+      .company-logo {
+        height: 100px;
+      }
+    }
+
+    .email,
+    .address {
+      margin-bottom: 10px;
+    }
+
+    .phone {
+      margin-bottom: 10px;
+      margin-top: 5px;
+    }
+    .profession {
+      margin-right: 0;
+      font-size: 20px;
+      p {
+        margin-top: 10px;
+      }
+    }
+
+    .name {
+      margin-right: 0;
+      margin-top: 0;
+      font-size: 24px;
+    }
+
+    .contact {
+      margin-top: auto;
+      margin-bottom: auto;
+      font-size: 20px;
+    }
+
+    .ecard-icon {
+      height: 20px;
+    }
+  }
+
+  .upper-data-wrapper {
+    align-items: center;
+  }
+
+  .lower-data-wrapper {
+    justify-content: space-between;
+    margin-bottom: 60px;
+  }
+}

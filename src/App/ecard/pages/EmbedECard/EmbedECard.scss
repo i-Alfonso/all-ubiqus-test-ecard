@@ -1,0 +1,232 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+html {
+  .embed {
+    width: fit-content;
+    height: 100vh;
+    margin: auto;
+    margin-bottom: 0;
+
+    .contact{
+      .ecard-icon{
+        @include breakpoint-max(mobile-landscape){
+          height: auto;
+        }
+      }
+    }
+
+    .ecard-main {
+      position: relative;
+      display: flex;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      -webkit-transition: -webkit-transform 0.6s;
+      transition: transform 0.6s;
+
+      @include breakpoint-max(mobile-landscape) {
+        @media (orientation: landscape) {
+          width: 100%;
+        }
+      }
+    }
+
+    .embed-buttons-wrapper {
+      .flip-button {
+        background-color: black;
+      }
+    }
+
+    .homepage-button {
+      background: center black no-repeat
+        url("../../atoms/images/ubiqus-icon-svg.svg");
+    }
+
+    .share-button {
+      background: center black no-repeat
+        url("../../atoms/images/share-button.png");
+    }
+
+    .active {
+      background: center black no-repeat
+        url("../../atoms/images/close-menu-sidebar-svg.svg");
+    }
+
+    .share-container {
+      background-color: black;
+      &::after {
+        background-color: black;
+      }
+    }
+
+    .embed-buttons-wrapper {
+      .flip-button.light {
+        background-color: $defaultBgColor;
+      }
+    }
+
+    .homepage-button.light {
+      background: center $defaultBgColor no-repeat
+        url("../../atoms/images/ubiqus-icon-svg.svg");
+    }
+
+    .share-button.light {
+      background: center $defaultBgColor no-repeat
+        url("../../atoms/images/share-button.png");
+    }
+
+    .active.light {
+      background: center $defaultBgColor no-repeat
+        url("../../atoms/images/close-menu-sidebar-svg.svg");
+    }
+
+    .share-container.light {
+      background-color: $defaultBgColor;
+      &::after {
+        background-color: $defaultBgColor;
+      }
+    }
+
+    .ecard-area {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      margin-bottom: auto;
+      min-height: auto;
+
+      @include breakpoint-max(tablet) {
+        @media (orientation: landscape) {
+          height: auto;
+        }
+      }
+
+      .ecard-container {
+        margin: auto;
+        margin-bottom: 10px;
+
+        @include breakpoint-max(ecard-max-width) {
+          width: 100vw;
+          margin-bottom: auto;
+          height: calc(100vw / 1.8);
+        }
+      }
+
+      .embed-buttons-wrapper {
+        display: flex;
+        align-items: center;
+        margin-top: 10px;
+      }
+
+      .flip-button {
+        display: block;
+        background-size: 40px;
+        border-radius: 25px;
+        width: 50px;
+        height: 50px;
+        margin-top: 0;
+        margin-left: 10px;
+        margin-right: 10px;
+        @include breakpoint-max(mobile) {
+          width: 40px;
+          background-size: 30px;
+          height: 40px;
+          margin-left: 2px;
+          margin-right: 2px;
+        }
+      }
+
+      .homepage-button {
+        background-size: 30px;
+        width: 50px;
+        height: 50px;
+        margin-left: 10px;
+        margin-right: 10px;
+        border-radius: 25px;
+        cursor: pointer;
+        border: none;
+        @include breakpoint-max(mobile) {
+          width: 40px;
+          height: 40px;
+          margin-left: 2px;
+          margin-right: 2px;
+        }
+      }
+
+      .share-button {
+        background-size: 38px;
+        width: 50px;
+        height: 50px;
+        margin-left: 10px;
+        margin-right: 10px;
+        border-radius: 25px;
+        border: none;
+        cursor: pointer;
+        @include breakpoint-max(mobile) {
+          width: 40px;
+          height: 40px;
+          margin-left: 2px;
+          margin-right: 2px;
+        }
+      }
+
+      .active {
+        background-size: 30px;
+      }
+
+      .share-container {
+        position: relative;
+        bottom: 0;
+        top: 0;
+        width: fit-content;
+        height: 46px;
+        left: auto;
+        margin-top: -46px;
+        flex-direction: row;
+        padding-top: 0;
+
+        @include breakpoint-max(mobile){
+          height: 94px;
+          flex-wrap: wrap;
+          max-width: 138px;
+          margin-top: -94px;
+        }
+
+        &::after {
+          content: "";
+          width: 50px;
+          height: 50px;
+          position: absolute;
+          right: 43px;
+          top: 35px;
+          z-index: -1;
+
+          @include breakpoint-max(mobile) {
+            width: 40px;
+            height: 45px;
+            right: 5px;
+            top: 80px;
+          }
+        }
+
+        .share-wrapper {
+          display: flex;
+          align-items: center;
+        }
+
+        .social-network-button {
+          width: 36px;
+          height: 36px;
+        }
+
+        .qr {
+          width: 36px;
+          height: 36px;
+          border-radius: 18px;
+          background-size: 34px;
+        }
+      }
+    }
+  }
+}

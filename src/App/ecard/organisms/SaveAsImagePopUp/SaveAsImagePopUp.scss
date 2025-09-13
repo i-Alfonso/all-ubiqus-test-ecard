@@ -1,0 +1,129 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.pop-up-component {
+  .pop-up-window-save-image {
+    width: 750px;
+    height: 300;
+    position: fixed;
+    left: calc(50% - 375px);
+    top: calc(50% - 150px);
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    z-index: 5;
+    @include breakpoint-max(mobile-big) {
+      @media (orientation: portrait) {
+        width: 500px;
+        height: 550px;
+        top: calc(50% - 275px);
+        left: calc(50% - 250px);
+      }
+      @media (orientation: landscape) {
+        width: 80vw;
+        height: 80vh;
+        top: calc(50% - 40vh);
+        left: calc(50% - 40vw);
+      }
+    }
+
+    @include breakpoint-max(mobile) {
+      width: 90vw;
+      left: calc(50% - 45vw);
+      height: 140vw;
+      top: calc(50% - 70vw);
+    }
+
+    .save-image-label {
+      font-family: $mainFont;
+      font-weight: bold;
+      font-size: 17px;
+      margin-top: 14px;
+      margin-bottom: 16px;
+      margin-left: 16px;
+      margin-right: 16px;
+      @include breakpoint-max(mobile) {
+        font-size: 5vw;
+        margin: 5vw;
+      }
+    }
+
+    .content-wrapper {
+      display: flex;
+      @include breakpoint-max(mobile-big) {
+        margin-top: auto;
+        margin-bottom: auto;
+        @media (orientation: portrait) {
+          flex-direction: column;
+        }
+      }
+
+    }
+
+    .image-wrapper {
+      display: flex;
+      flex-direction: column;
+      margin-left: auto;
+      margin-right: auto;
+      .image {
+        width: 300px;
+        @include breakpoint-max(mobile-big) {
+          @media (orientation: landscape) {
+            width: 30vw;
+          }
+        }
+
+        @include breakpoint-max(mobile) {
+          @media (orientation: portrait) {
+            width: 70vw;
+          }
+        }
+      }
+
+      .download-image {
+        width: 60px;
+        height: 40px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        border: 1px rgb(80, 170, 23) solid;
+        border-radius: 4px;
+        background: url("../../atoms/images/save-on.svg") center no-repeat;
+        background-size: 24px;
+        cursor: pointer;
+        @include breakpoint-max(mobile-big) {
+          @media (orientation: landscape) {
+            width: 7.5vw;
+            height: 5vw;
+            margin-top: 2vw;
+            margin-bottom: 2vw;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          @media (orientation: portrait) {
+            width: 15vw;
+            height: 10vw;
+            margin-top: 5vw;
+            margin-bottom: 5vw;
+          }
+        }
+      }
+    }
+
+    .loading-label {
+      font-family: $mainFont;
+      font-size: 15px;
+      margin-left: 16px;
+      margin-right: 16px;
+      margin-top: 100px;
+      margin-bottom: 100px;
+      text-align: center;
+
+      @include breakpoint-max(mobile) {
+        font-size: 4vw;
+      }
+    }
+  }
+}

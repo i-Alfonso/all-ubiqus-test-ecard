@@ -1,0 +1,126 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.sidebar-button {
+  border: none;
+  border-radius: 100%;
+
+  margin-bottom: 5px;
+  height: 36px;
+  width: 36px;
+  cursor: pointer;
+
+  @include breakpoint-max(tablet) {
+    background-color: black;
+    height: 48px;
+    width: 48px;
+  }
+
+
+  @include breakpoint-height-max(sidebar-max-height){
+    height: 12vh;
+    width: 12vh;
+  }
+
+  @include breakpoint-max(mobile) {
+    height: 40px;
+    width: 40px;
+  }
+}
+
+.ad-container {
+  display: none;
+  @include breakpoint-max(tablet) {
+    display: block;
+    height: 60px;
+    width: 468px;
+    margin: auto;
+    margin-left: auto;
+    margin-top: 0;
+    background-color: rebeccapurple;
+    @media (orientation:landscape){
+      margin-right: auto;
+    }
+  }
+
+  @include breakpoint-max(mobile-landscape){
+    @media (orientation:landscape){
+      height: 15vh;
+      width: 50vw;
+    }
+  }
+
+  @include breakpoint-max(mobile){
+    width: 60vw;
+    height: 14vw;
+    margin-left: auto;
+    margin-bottom: auto;
+    margin-top: auto;
+  }
+}
+
+.buttons-wrapper {
+  display: flex;
+  flex-flow: column wrap;
+
+  @include breakpoint-max(tablet) {
+    height: 255px;
+    width: fit-content;
+  }
+
+  @include breakpoint-max(mobile-landscape){
+    @media (orientation:landscape){
+      height: 70vh;
+    }
+  }
+
+  @include breakpoint-max(mobile){
+    flex-flow: row wrap;
+    align-items: center;
+    height: 35vh;
+    margin-bottom: 20px;
+  }
+}
+
+.sidebar-buttons-wrapper {
+  .open {
+    background: $defaultBgColor url("../../atoms/images/close-menu-sidebar.png")
+      no-repeat;
+
+    @include breakpoint-max(tablet) {
+      z-index: 2;
+      background: black center no-repeat
+        url("../../atoms/images/close-menu-sidebar-svg.svg");
+      background-size: 28px;
+    }
+
+    @include breakpoint-max(mobile){
+      background-size: 24px;
+    }
+
+    &::after {
+      display: block;
+      position: relative;
+      content: "";
+      width: 60px;
+      height: 36px;
+      z-index: -1;
+      bottom: 8px;
+      border: none;
+      border-radius: 15px;
+
+      background-color: $defaultBgColor;
+
+      @include breakpoint-max(tablet) {
+        display: none;
+      }
+    }
+  }
+
+  .unselected {
+    @include breakpoint-max(tablet) {
+      background-color: rgb(44, 44, 44);
+      z-index: 2;
+    }
+  }
+}

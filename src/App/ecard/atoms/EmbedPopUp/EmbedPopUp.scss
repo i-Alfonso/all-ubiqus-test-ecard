@@ -1,0 +1,93 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.pop-up-component {
+  .pop-up-window {
+    background-color: white;
+    width: 540px;
+    height: 300px;
+    border-radius: 5px;
+    position: fixed;
+    left: calc(50% - 275px);
+    top: calc(50% - 150px);
+    z-index: 5;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+
+    @include breakpoint-max(mobile){
+      width: 90vw;
+      padding-right: 2.5vw;
+      padding-left: 2.5vw;
+
+      left: calc(50% - 47.5vw);
+      height: 350px;
+      top: calc(50% - 175px);
+    }
+
+    .embed-ecard-label {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 17px;
+    }
+
+    .buttons-theme-wrapper{
+      display: flex;
+      align-content: center;
+      margin-bottom: 0;
+
+      label{
+        margin: auto;
+        margin-left: 5px;
+        margin-right: 3px;
+      }
+
+      input{
+        position: relative;
+        top: 1px;
+        margin-right: 30px;
+        color: bisque;
+        margin-top: 0;
+      }
+    }
+
+    .copy-paste-prompt{
+      font-size: 14px;
+      font-style: italic;
+    }
+
+    .embed-code{
+      width: 460px;
+      margin-left: auto;
+      margin-right: auto;
+      font-weight: bold;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+
+      @include breakpoint-max(mobile){
+        width: 100%;
+      }
+    }
+
+    .copy-to-clipboard{
+      font-weight: bold;
+      font-size: 14px;
+      color: $ubiqusGreen;
+      padding: 5px;
+      padding-left: 10px;
+      padding-right: 10px;
+      border: solid 2px $ubiqusGreen;
+      background-color: transparent;
+      border-radius: 6px;
+      margin: auto;
+      cursor: pointer;
+
+      &:active{
+        background-color: $ubiqusGreen;
+        color: white;
+      }
+    }
+
+  }
+
+}

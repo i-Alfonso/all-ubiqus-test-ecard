@@ -1,0 +1,242 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.features {
+  background: $defaultBgColor url("../../atoms/images/more-button.png")
+    no-repeat;
+
+  @include breakpoint-max(tablet) {
+    background: center black url("../../atoms/images/more-button-svg.svg")
+      no-repeat;
+    background-size: 34px;
+  }
+
+  @include breakpoint-max(mobile) {
+    background-size: 28px;
+  }
+}
+
+.features.unselected{
+  @include breakpoint-max(tablet){
+    background: center no-repeat rgb(44,44,44) url("../../atoms/images/more-button-unselected-svg.svg");
+    background-size: 34px;
+  }
+
+  @include breakpoint-max(mobile) {
+    background-size: 28px;
+  }
+}
+
+.features-menu {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  background-color: $defaultBgColor;
+  left: 44px;
+  min-width: 180px;
+  width: max-content;
+  border-radius: 8px;
+  @include breakpoint-max(max-width-features-menu-open){
+    min-width: 120px;
+    width: auto;
+  }
+
+  @include breakpoint-max(tablet) {
+    height: 100%;
+    width: 614px;
+    top: 0;
+    left: 23px;
+    background-color: black;
+
+  }
+
+  @include breakpoint-max(mobile-landscape){
+    @media (orientation: landscape){
+      width: 95vw;
+    }
+  }
+
+  @include breakpoint-max(mobile){
+    width: 100%;
+    height: 60vh;
+    left: 0;
+    padding-left: 0;
+    top: auto;
+    flex-direction: column-reverse;
+    bottom: 15px;
+    border-radius: 5px;
+  }
+  .create-ecard{
+    @include breakpoint-max(mobile){
+      font-size: 10px;
+      flex-direction: column;
+      height: 50%;
+      width: 33%;
+      margin: auto;
+    }
+  }
+
+  .buttons-wrapper{
+    @include breakpoint-max(tablet){
+      margin-left: 70px;
+    }
+    @include breakpoint-max(mobile){
+      margin-left: 0;
+      width: 100%;
+      margin-bottom: 6vh;
+    }
+
+    a{
+      @include breakpoint-max(mobile){
+        font-size: 10px;
+        flex-direction: column;
+        height: 50%;
+        width: 33%;
+        margin: auto;
+      }
+
+      .button{
+        width: fit-content;
+        @include breakpoint-max(mobile){
+          text-align: center;
+        }
+        
+      }
+    }
+  }
+
+
+
+  .menu-link{
+    text-decoration: none;
+  }
+
+  .button {
+    font-size: 12px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    font-family: $mainFont;
+    background-color: transparent;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid rgb(204, 204, 204);
+    width: 100%;
+
+    @include breakpoint-max(max-width-features-menu-open){
+      height: 50px;
+      text-align: left;
+    }
+
+    @include breakpoint-max(tablet) {
+      height: 85px;
+      border-bottom: none;
+      width: 250px;
+      color: white;
+    }
+
+    @include breakpoint-max(mobile-landscape){
+      @media (orientation:landscape) {
+        height: 22vh;
+      }
+      
+    }
+
+    @include breakpoint-max(mobile){
+      font-size: 10px;
+      flex-direction: column;
+      height: 50%;
+      width: 33%;
+      margin: auto;
+      text-align: center;
+    }
+
+    &:hover {
+      color: rgb(88, 88, 88);
+      @include breakpoint-max(tablet) {
+        color: $ubiqusGreen;
+      }
+    }
+
+    img {
+      height: 22px;
+      width: 22px;
+      margin-right: 5px;
+
+      @include breakpoint-max(tablet){
+        margin-right: 10px;
+      }
+
+      @include breakpoint-max(mobile){
+        margin-right: 0;
+        margin-bottom: 5px;
+      }
+    }
+
+    .icon-wrapper{
+      display: flex;
+
+      @include breakpoint-max(mobile){
+        margin-top: 6vh;
+      }
+      &::after{
+        content: "";
+        height: 1px;
+        position: relative;
+        width: 40px;
+        background-color: rgb(37, 37, 37);
+        margin-right: -40px;
+        left: 50px;
+        bottom: -50px;
+
+        @include breakpoint-min(laptop){
+          display: none;
+        }
+        @include breakpoint-max(mobile-landscape){
+          @media (orientation:landscape) {
+            width: 10vh;
+            margin-right: -10vh;
+            left: 20%;
+            bottom: -13.5vh;
+
+          }
+        }
+
+        @include breakpoint-max(mobile){
+          width: 10vw;
+          margin-right: -10vw;
+          left: -8vw;
+          top: 11.5vh;
+        }
+      }
+    }
+
+    .bottom-row-landscape{
+      &::after{
+        @include breakpoint-max(tablet){
+          display: none;
+        }
+
+        @include breakpoint-max(mobile){
+          display: block;
+        }
+      }
+    }
+
+    .bottom-row-portrait{
+      &::after{
+        @include breakpoint-max(mobile){
+          display: none;
+        }
+      }
+    }
+  }
+
+
+  .create {
+    border-bottom: none;
+  }
+}

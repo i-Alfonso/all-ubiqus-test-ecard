@@ -1,0 +1,71 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.embed {
+
+  .share-container{
+    .social-network-button, .button{
+      margin: 5px;
+    }
+  }
+  .personal {
+    .name {
+      @include breakpoint-max(ecard-max-width) {
+        font-size: 5.9vw;
+        margin-top: 23vw;
+      }
+    }
+
+    .profession {
+      &-license,
+      &-occupation {
+        @include breakpoint-max(ecard-max-width) {
+          font-size: 3.6vw;
+        }
+      }
+    }
+  }
+
+  .personal-back{
+    .social-media-links{
+      @include breakpoint-max(ecard-max-width){
+        margin-top: 1vw;
+        margin-bottom: 1vw;
+      }
+
+      .social-media-icon{
+        @include breakpoint-max(ecard-max-width){
+          height: 6.2vw;
+          width: 6.2vw;
+          margin: 0.8vw;
+        }
+      }
+    }
+
+    .contact{
+      @include breakpoint-max(ecard-max-width){
+        font-size: 3.6vw;
+      }
+
+      .component{
+        @include breakpoint-max(ecard-max-width){
+          margin-top: 1.8vw;
+          margin-bottom: 1.8vw;
+        }
+      }
+
+      .ecard-icon{
+        @include breakpoint-max(ecard-max-width){
+          height: 3.2vw;
+        }
+        
+      }
+    }
+
+    .webpage-link{
+      @include breakpoint-max(ecard-max-width){
+        font-size: 3.8vw;
+      }
+    }
+  }
+}

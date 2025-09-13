@@ -1,0 +1,68 @@
+{
+  "en": {
+    "eCard": {
+      "codeRegLicense": "Professional License: "
+    },
+    "sidebar": {
+      "features": {
+        "saveContact": "Save contact to device",
+        "saveToECardHolder": "Save to eCard holder",
+        "print": "Print eCard",
+        "downloadImage": "Download as image",
+        "edit": "Edit eCard",
+        "create": "Create eCard"
+
+      },
+      "embed": {
+        "embedECard": "Embed eCard",
+        "buttonsTheme": "Buttons theme:",
+        "lightTheme": "Light",
+        "darkTheme": "Dark",
+        "copyPastePrompt": "Copy the following code and paste on a web file to display the card",
+        "copy": "Copy",
+        "copiedToClipboard": "Copied to clipboard!",
+        "iframeError": "Oops... We couldn't generate your code due to:",
+        "iframeIdMissing": "Couldn't find eCard ID...",
+        "iframeTypeMissing": "Couldn't find eCard type...",
+        "iframeButtonThemeMissing": "No button theme found..."
+      },
+      "saveAsImage":{
+        "label": "Download eCard as image",
+        "loading": "Hold on, we're generating your images"
+      }
+    }
+
+  },
+  "es": {
+    "eCard": {
+      "codeRegLicense": "Cédula Prof. "
+    },
+    "sidebar": {
+      "features": {
+        "saveContact": "Guardar contacto",
+        "saveToECardHolder": "Guardar al tarjetero",
+        "print": "Imprimir eCard",
+        "downloadImage": "Descargar como imagen",
+        "edit": "Editar eCard",
+        "create": "Crear eCard"
+      },
+      "embed": {
+        "embedECard": "Insertar eCard",
+        "buttonsTheme": "Tema de los botones:",
+        "lightTheme": "Claro",
+        "darkTheme": "Oscuro",
+        "copyPastePrompt": "Copia el código debajo y pégalo en un documento web para ver la card",
+        "copy": "Copiar",
+        "copiedToClipboard": "Copiado al portapapeles!",
+        "iframeError": "Ups... No pudimos generar tu código debido a que:",
+        "iframeIdMissing": "No se encontró el ID de la eCard...",
+        "iframeTypeMissing": "No se encontró el tipo de la eCard...",
+        "iframeButtonThemeMissing": "No se encontró el tema de los botones..."
+      },
+      "saveAsImage":{
+        "label": "Descargar eCard como imagen",
+        "loading": "Un momento, estamos generando tus imágenes"
+      }
+    }
+  }
+}

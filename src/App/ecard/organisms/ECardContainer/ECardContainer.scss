@@ -1,0 +1,86 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.ecard-container {
+  width: 648px;
+  height: 360px;
+  margin: auto;
+  margin-top: auto;
+  margin-bottom: 10px;
+  display: flex;
+  margin-right: 10px;
+
+  .ecard-main {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    -webkit-transition: -webkit-transform 0.6s;
+    transition: transform 0.6s;
+
+    @include breakpoint-max(mobile-landscape){
+      @media (orientation: landscape){
+        position: fixed;
+        width: calc(100% - 58px);
+        right: 0;
+      }
+    }
+
+    .ecard-front,
+    .ecard-back {
+      position: absolute;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      display: flex;
+      width: 100%;
+      height: 100%;
+      flex-direction: column;
+      transform-style: preserve-3d;
+      
+    }
+
+    .ecard-front {
+      background-color: transparent;
+      z-index: 1;
+    }
+
+    .ecard-back {
+      -webkit-transform: rotateY( -180deg);
+      transform: rotateY( -180deg);
+      z-index: 2;
+    }
+
+    .name {
+      font-weight: bolder;
+    }
+
+    .webpage-link {
+      font-weight: bolder;
+      color: black;
+      text-decoration: none;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .email{
+      display: flex;
+      flex-direction: row;
+      a{
+        word-wrap: break-word;
+        max-width: 350px;
+      }
+      
+    }
+
+  }
+
+  .fullscreen{
+    @include breakpoint-max(mobile-landscape){
+      @media (orientation: landscape){
+        position: static;
+        width: 100%;
+      }
+    }
+  }
+}

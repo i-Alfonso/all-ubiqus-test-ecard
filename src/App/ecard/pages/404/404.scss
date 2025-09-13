@@ -1,0 +1,194 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.not-found{
+  .header{
+    @include breakpoint-max(tablet){
+      display: none;
+    }
+  }
+
+  .footer{
+    @include breakpoint-max(tablet){
+      display: none;
+    }
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  font-family: $mainFont;
+  height: 100%;
+
+  .sidebar-wrapper{
+    position: fixed;
+    left: 1vw;
+    bottom: 1vw;
+    z-index: 2;
+    margin: 0;
+    display: none;
+
+    @include breakpoint-max(tablet){
+      display: block;
+      width: fit-content;
+      height: fit-content;
+    }
+
+    .main-menu-container{
+      @include breakpoint-max(mobile){
+        bottom: 0;
+        position: fixed;
+        width: 80vw;
+        height: fit-content;
+        bottom: 6vw;
+        left: 1vw;
+      }
+
+      .main-menu-button{
+        height: 10vh;
+      }
+
+      .menu-buttons-wrapper{
+        flex-flow: row wrap;
+        height: 20vh;
+      }
+      
+    }
+
+    .language-menu-container{
+      bottom: 4vw;
+    }
+  }
+
+  .section {
+    display: flex;
+    position: relative;
+    width: 100%;
+    flex-direction: column;
+
+    .notch {
+      height: 72px;
+      width: 100%;
+      position: absolute;
+      background-color: white;
+      left: 0;
+      bottom: -1px;
+      clip-path: polygon(0 100%, 100% 0, 100% 100%);
+
+      @include breakpoint-max(mobile){
+        height: 26px;
+      }
+    }
+  }
+
+  .top {
+    background-color: black;
+    padding-top: 22vh;
+
+    @include breakpoint-max(tablet){
+      padding-top: 5%;
+      height: 45vh;
+    }
+
+    @include breakpoint-max(mobile){
+      padding-top: 22vh;
+      height: 30vh;
+    }
+
+    .message{
+      color:rgb(80, 170, 23);
+      text-align: center;
+      font-family: $mainFont;
+      font-weight: bolder;
+      margin-bottom:0;
+      font-size: 28px;
+      @include breakpoint-max(tablet){
+        margin-top: auto;
+      }
+
+      @include breakpoint-max(mobile){
+        font-size: 20px;
+      }
+    }
+
+    h1 {
+      color: rgb(80, 170, 23);
+      position: relative;
+      align-self: center;
+      z-index: 1;
+      top:50px;
+      margin: 0;
+      margin-top: -50px;
+      font-size: 190px;
+      font-weight: bolder;
+
+      @include breakpoint-max(tablet){
+        font-size: 130px;
+        top:30px;
+      }
+
+      @include breakpoint-max(mobile){
+        margin-left: auto;
+        top: 50px;
+        font-size: 120px;
+        margin-right: auto;
+      }
+    }
+  }
+
+  .bottom {
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: auto;
+
+    .row-wrapper{
+      display: flex;
+      flex-direction: row;
+      margin-top: 40px;
+      margin-bottom: 22vh;
+
+      @include breakpoint-max(tablet){
+        margin-bottom: auto;
+        height: 100%;
+      }
+      
+      @include breakpoint-max(mobile){
+        flex-direction: column; 
+        margin-bottom: 10vh;
+        margin-top: 12vw;
+      }
+    }
+
+    p {
+      font-size: 20px;
+      @include breakpoint-max(mobile) {
+        font-size: 18px;
+      }
+    }
+
+    a{
+      text-decoration: none;
+      align-self: center;
+    }
+
+    button {
+      width: fit-content;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      margin: 5vw;
+      border: none;
+      background-color: transparent;
+      color: rgb(80, 170, 23);
+      border-radius: 25px;
+      cursor: pointer;
+
+      img{
+        margin-right: 10px;
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+}

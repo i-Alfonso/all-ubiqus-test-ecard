@@ -1,0 +1,153 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.ecard-page {
+  .enterprise {
+    .lower-data-wrapper,
+    .upper-data-wrapper {
+      @include breakpoint-max(mobile) {
+        flex-direction: column;
+      }
+
+      .logo-container {
+        .company-logo {
+          @include breakpoint-max(mobile-landscape) {
+            @media (orientation: landscape) {
+              height: 24vh;
+            }
+          }
+
+          @include breakpoint-max(mobile) {
+            height: 25vw;
+            margin-top: 2vh;
+          }
+        }
+      }
+
+      .email,
+      .address{
+        @include breakpoint-max(mobile) {
+          margin-top: 0;
+        }
+      }
+
+      .phone{
+        .phone-data{
+          @include breakpoint-max(mobile) {
+            margin-top: 10px;
+            margin-bottom: 0;
+          }
+        }
+      }
+
+      .profession{
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            font-size: 5vh;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          font-size: 5vw;
+        }
+      }
+
+      .name{
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            font-size: 6.7vh;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          font-size: 7vw;
+          margin-top: auto;
+        }
+      }
+
+      .contact{
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            font-size: 5.2vh;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          margin-bottom: 0;
+          margin-top: 10vh;
+          font-size: 5vw;
+        }
+      }
+
+      .ecard-icon{
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            height: 5vh;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          height: 5vw;
+        }
+      }
+    }
+
+    .lower-data-wrapper{
+      @include breakpoint-max(mobile) {
+        margin-bottom: 10vh;
+        margin-top: 0;
+      }
+    }
+
+    .logo-container {
+      @include breakpoint-max(mobile) {
+        margin-bottom: 10vh;
+      }
+
+      .company-logo {
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            height: 53vh;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          height: 60vw;
+        }
+      }
+    }
+
+    .organization-info {
+      @include breakpoint-min(mobile) {
+        display: none;
+      }
+    }
+
+    .webpage-link {
+      @include breakpoint-max(mobile-landscape) {
+        @media (orientation: landscape) {
+          font-size: 7vh;
+        }
+      }
+
+      @include breakpoint-max(mobile) {
+        font-size: 6vw;
+        margin-bottom: auto;
+        margin-top: 0;
+      }
+    }
+
+    .social-media-links {
+      .social-media-icon {
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            height: 10vh;
+            width: 10vh;
+            margin: 1vh;
+          }
+        }
+
+        @include breakpoint-max(mobile) {
+          height: 10vw;
+          width: 10vw;
+          margin: 1vw;
+        }
+      }
+    }
+  }
+}

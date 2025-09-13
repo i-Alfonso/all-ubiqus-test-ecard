@@ -1,0 +1,186 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.swipe-cta {
+  position: relative;
+  display: none;
+  width: 100px;
+  height: 30px;
+  margin-top: -34px;
+  top: 44px;
+  right: 9px;
+  margin-left: -104px;
+  background-color: rgba(245, 245, 245, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  z-index: 6;
+  flex-direction: row;
+
+  @include breakpoint-max(mobile-landscape) {
+    display: flex;
+    width: 22vw;
+    height: 6vw;
+    position: fixed;
+    top: 2vw;
+    right: 2vw;
+    margin: auto;
+  }
+
+  @include breakpoint-max(mobile){
+    width: 34vw;
+    height: 10vw;
+  }
+
+  .hand-icon {
+    position: absolute;
+    height: 4vw;
+    left: 1.5vw;
+    top: 0.8vw;
+    transform: rotate(45deg);
+
+    transform-origin: center 60%;
+    animation: handAnim 1.4s ease-out infinite;
+
+    @include breakpoint-max(mobile){
+      height: 7vw;
+      top: 1.5vw;
+      animation: handAnimPortrait 1.4s ease-out infinite;
+    }
+  }
+
+  .swipe-label {
+    position: absolute;
+    bottom: 0.5vw;
+    text-align: center;
+    width: 100%;
+    font-family: $mainFont;
+    font-weight: bold;
+    font-size: 2.2vw;
+    color: rgb(70, 70, 70);
+    @include breakpoint-max(mobile){
+      font-size: 3.5vw;
+    }
+  }
+
+  .trail-icon {
+    position: absolute;
+    top: -5.2vw;
+    height: 14vw;
+    left: 4.5vw;
+    animation: trailAnim 1.4s ease-out infinite;
+    @include breakpoint-max(mobile){
+      height: 22vw;
+      left: 6vw;
+      top: -7.5vw;
+      animation: trailAnimPortrait 1.4s ease-out infinite;
+    }
+  }
+}
+
+@keyframes handAnim {
+  0% {
+    left: 18vw;
+    transform: rotate(45deg);
+  }
+
+  70% {
+    left: 1.5vw;
+    transform: rotate(-45deg);
+  }
+
+  100% {
+    transform: rotate(-45deg);
+  }
+}
+
+@-webkit-keyframes handAnim {
+  0% {
+    left: 18vw;
+    -webkit-transform: rotate(45deg);
+  }
+
+  70% {
+    left: 1.5vw;
+    -webkit-transform: rotate(-45deg);
+  }
+
+  100% {
+    -webkit-transform: rotate(-45deg);
+  }
+}
+
+@keyframes handAnimPortrait {
+  0% {
+    left: 26vw;
+    transform: rotate(45deg);
+  }
+
+  70% {
+    left: 1.5vw;
+    transform: rotate(-45deg);
+  }
+
+  100% {
+    transform: rotate(-45deg);
+  }
+}
+
+@-webkit-keyframes handAnimPortrait {
+  0% {
+    left: 26vw;
+    -webkit-transform: rotate(45deg);
+  }
+
+  70% {
+    left: 1.5vw;
+    -webkit-transform: rotate(-45deg);
+  }
+
+  100% {
+    -webkit-transform: rotate(-45deg);
+  }
+}
+
+@keyframes trailAnim {
+  7% {
+    -webkit-clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+    clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+  }
+
+  55% {
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+@-webkit-keyframes trailAnim {
+  7% {
+    -webkit-clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+  }
+
+  55% {
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+@keyframes trailAnimPortrait {
+  7% {
+    -webkit-clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+    clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+  }
+
+  57% {
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+@-webkit-keyframes trailAnimPortrait {
+  7% {
+    -webkit-clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+  }
+
+  57% {
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+

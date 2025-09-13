@@ -1,0 +1,19 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.feature-description{
+  width: fit-content;
+  height: fit-content;
+  font-size: $fontSize;
+  font-family: $mainFont;
+  padding: 15px;
+  padding-bottom: 0;
+  margin: auto;
+  margin-bottom: 0;
+  text-align: justify;
+
+  @include breakpoint-max(tablet){
+    font-size: 18px;
+  }
+
+}

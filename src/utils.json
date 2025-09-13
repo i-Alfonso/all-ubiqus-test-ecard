@@ -1,0 +1,54 @@
+{
+  "knownLangs": [
+    "en",
+    "es"
+  ],
+  "jsonAPIURL": "http://ubiqusme.local/5nmnY4Cfxr/jsonapi",
+  "eCardDataArchetypes": {
+    "personalECardDataArchetype": {
+      "eCardType": "personal",
+      "eCardTags": null,
+      "backgroundID": null,
+      "backgroundAttributes": {},
+      "identity": {
+        "first_name": null,
+        "middle_name": null,
+        "last_name": null,
+        "surname": null,
+        "prefix": null,
+        "suffix": null
+      },
+      "phone": [],
+      "ecardAddress": {
+        "address": {
+          "country_code": null,
+          "address_line1": null,
+          "address_line2": null,
+          "administrative_area": null,
+          "dependent_locality": null,
+          "locality": null,
+          "postal_code": null
+        }
+      },
+      "ecardEmail": {
+        "email": null
+      },
+      "Web Site": null,
+      "socialMediaURLs": {
+
+      },
+      "socialMediaUserName": {
+
+      },
+
+      "socialMediaTypes": {
+
+      },
+      
+      "profession":{
+        "professionJobTitle": null,
+        "codeRegLicense" : null
+      }
+    }
+  }
+}

@@ -1,0 +1,1440 @@
+[
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "gb091088is",
+    "eCardType": "advertising",
+    "eCardAlias": "advertisingCard",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Dolci Memela",
+      "slogan": "Las mejores memelas!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    },
+    "input": {
+      "customTextContent": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "dj201993kj",
+    "eCardAlias": "MyPersonalECard",
+    "eCardType": "personal",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "name": "Doe Pastries",
+      "data": "Pastries and more",
+      "slogan": "Your pastries for parties!",
+      "imgURL": "https://via.placeholder.com/100"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional",
+      "professionalLicense": "2345323"
+    }
+  },
+  {
+    "userAlias": "angela",
+    "eCardId": "md110698op",
+    "eCardAlias": "DolciMemela",
+    "eCardType": "enterprise",
+    "identity": {
+      "firstName": "Angela",
+      "middleName": "T.",
+      "surname": "Farrington"
+    },
+    "organization": {
+      "imgURL": "https://via.placeholder.com/150"
+    },
+    "phone": {
+      "staticNumber": "718 307 5737",
+      "mobileNumber": "2223 34 3898"
+    },
+    "address": {
+      "primaryAddress": "64 Alderton St",
+      "city": "Queens",
+      "state": "NY",
+      "zipCode": "11734"
+    },
+    "email": "dona.pelos@hotmail.com",
+    "webpageLink": "www.memelas.com.mx",
+    "socialMediaURLs": {
+      "facebook": "#",
+      "twitter": "#",
+      "whatsapp": "#",
+      "instagram": "#",
+      "linkedin": "#"
+    },
+    "socialMediaUserName": {
+      "facebook": "/dona-pelos-66",
+      "twitter": "@dona_pelos",
+      "whatsapp": "2223-34-3898",
+      "instagram": "@dona_pelos"
+    },
+    "profession": {
+      "occupation": "Memelera Profesional"
+    }
+  }
+]

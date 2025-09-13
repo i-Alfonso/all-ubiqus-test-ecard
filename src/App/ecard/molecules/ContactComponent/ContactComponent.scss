@@ -1,0 +1,84 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.contact {
+  .email {
+    img{
+      position: relative;
+      top: 3.5px;
+      @include breakpoint-max(mobile-landscape){
+        @media (orientation: landscape){
+          top: 1.2vh;
+        }
+        
+      }
+
+      @include breakpoint-max(mobile){
+        top: 1.5vw;
+      }
+    }
+    a {
+      text-decoration: none;
+      color: black;
+    }
+  }
+
+  .phone {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .phone-data {
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+  }
+
+  .ecard-icon {
+    margin-right: 5px;
+    margin-bottom: auto;
+    margin-top: auto;
+    @include breakpoint-max(mobile-landscape){
+      @media (orientation: landscape) {
+        height: 6vh;
+      }
+    }
+
+    @include breakpoint-max(mobile){
+      height: 6vw;
+    }
+  }
+
+  .address {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    p{
+      margin: 0;
+    }
+
+    a { 
+    max-height: 62px;
+    overflow: hidden;
+      color: black;
+      text-decoration: none;
+    }
+  }
+}
+
+.print{
+  .contact{
+    .email{
+      
+      img{
+        top: 1px;
+        @include breakpoint-max(mobile){
+          top: 0.02cm
+        }
+      }
+    }
+  }
+}

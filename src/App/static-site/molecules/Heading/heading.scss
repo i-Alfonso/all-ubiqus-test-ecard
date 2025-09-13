@@ -1,0 +1,29 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.heading{
+    font-family: $mainFont;
+    font-size: $fontSize;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    width: 100%;
+
+    .header-text{
+        font-size: 48px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    span{
+        color: $primaryColor;
+    }
+    .paragraph-text{
+        text-align: justify;
+        margin-bottom: 40px;
+
+        @include breakpoint-max(tablet){
+            font-size: 18px;
+        }
+    }
+}

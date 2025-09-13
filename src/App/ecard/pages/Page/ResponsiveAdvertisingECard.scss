@@ -1,0 +1,202 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.ecard-page {
+  .advertising {
+    .row-wrapper-upper {
+      @include breakpoint-max(mobile) {
+        flex-direction: column-reverse;
+        justify-content: space-between;
+      }
+
+      .name {
+        @include breakpoint-height-max(sidebar-max-height){
+          margin-top: 10vh;
+        }
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            font-size: 7vh;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          margin-top: auto;
+          font-size: 7vw;
+        }
+      }
+
+      .contact {
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            font-size: 5vh;
+          }
+        }
+
+        @include breakpoint-max(mobile) {
+          margin-bottom: 0;
+          margin-top: 10vh;
+          font-size: 5vw;
+        }
+
+        .ecard-icon {
+          @include breakpoint-max(mobile-landscape) {
+            @media (orientation: landscape) {
+              height: 5vh;
+              width: 5vh;
+            }
+          }
+          @include breakpoint-max(mobile) {
+            height: 5vw;
+            width: 5vw;
+          }
+        }
+      }
+
+      .profession {
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            font-size: 5vh;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          font-size: 5vw;
+        }
+      }
+
+      .phone {
+        .phone-data {
+          @include breakpoint-max(mobile) {
+            margin-top: 10px;
+            margin-bottom: 0;
+          }
+        }
+      }
+
+      .social-media-links {
+        @include breakpoint-max(mobile) {
+          display: block;
+          margin-bottom: 50px;
+        }
+
+        .social-media-icon {
+          @include breakpoint-max(mobile-landscape) {
+            @media (orientation: landscape) {
+              height: 12vh;
+              width: 12vh;
+              margin: 1vh;
+            }
+          }
+          @include breakpoint-max(mobile) {
+            height: 10vw;
+            width: 10vw;
+            margin: 1vw;
+          }
+        }
+      }
+    }
+
+    .row-wrapper-lower {
+      @include breakpoint-max(mobile) {
+        margin-bottom: auto;
+        margin-top: 10vh;
+      }
+
+      .social-media-links {
+        @include breakpoint-max(mobile) {
+          display: none;
+        }
+
+        .social-media-icon {
+          @include breakpoint-max(mobile-landscape) {
+            @media (orientation: landscape) {
+              height: 12vh;
+              width: 12vh;
+              margin: 1vh;
+            }
+          }
+          @include breakpoint-max(mobile) {
+            height: 10vw;
+            width: 10vw;
+            margin: 1vw;
+          }
+        }
+      }
+
+      .webpage-link {
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            font-size: 7vh;
+          }
+        }
+
+        @include breakpoint-max(mobile) {
+          margin-bottom: auto;
+          margin-right: auto;
+          margin-top: 0;
+          font-size: 6vw;
+        }
+      }
+    }
+
+    .logo-container {
+      @include breakpoint-max(mobile) {
+        margin: auto;
+        margin-bottom: 2vh;
+      }
+
+      .company-logo {
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            height: 48vh;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          height: 25vw;
+          margin-top: 2vh;
+        }
+      }
+    }
+  }
+
+  .ecard-main {
+    .ecard-front {
+      .custom-text {
+        @include breakpoint-height-max(sidebar-max-height){
+          font-size: 5.5vh;
+        }
+
+        @include breakpoint-max(mobile) {
+          min-height: 55vh;
+          margin-top: auto;
+          margin-bottom: auto;
+          font-size: 5vw;
+        }
+
+        h2 {
+          @include breakpoint-max(mobile) {
+            margin: 1vh;
+          }
+        }
+
+        p {
+          @include breakpoint-max(mobile) {
+            margin: 2vh;
+          }
+        }
+
+        .list {
+          @include breakpoint-max(mobile) {
+            max-height: fit-content;
+            margin-left: 0;
+            margin-right: 0;
+          }
+        }
+
+        li {
+          @include breakpoint-max(mobile) {
+            margin-left: 20vw;
+          }
+        }
+      }
+    }
+  }
+}

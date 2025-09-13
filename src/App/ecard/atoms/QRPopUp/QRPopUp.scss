@@ -1,0 +1,20 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.pop-up-window-qr{
+    position: fixed;
+    z-index: 5;
+    width: 220px;
+    height: 220px;
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    left: calc(50% - 110px);
+    top: calc(50% - 110px);
+
+    .qr-container{
+        height: 150px;
+        width: 150px;
+        margin: auto;
+    }
+}

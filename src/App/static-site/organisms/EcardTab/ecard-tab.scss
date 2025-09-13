@@ -1,0 +1,200 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.tab-container{
+  width: 720px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  margin-bottom: 50px;
+
+  @include breakpoint-max(mobile-big) {
+    width: 100%;
+  }
+  @include breakpoint-max(mobile) {
+    height: 560px;
+  }
+
+  &::after {
+    display: block;
+    content: "";
+    width: inherit;
+    height: 12px;
+    background: rgba(10, 10, 10, 0.4);
+    position: relative;
+    bottom: -10%;
+    border-radius: 50%;
+    filter: blur(4px);
+  }
+
+    .tab-wrapper {
+        display: flex;
+        justify-content: space-between;
+        .personal{
+            @include breakpoint-min(tablet){
+                img{
+                    margin-left: 0;
+                }
+                &:hover,
+                &.active {
+                    img{
+                        content: url("../../../../images/personal-ecard-hover.png");
+                    }
+                }
+                &.active {
+                    &::after {
+                      content: url("../../../../images/selector.png");
+                      position: relative;
+                      top: 62%;
+                      left: 30%;
+                    }
+                }
+            }
+        }
+
+        .enterprise{
+            padding-left: 20px;
+            padding-right: 20px;
+
+            @include breakpoint-min(tablet){
+
+                &:hover,
+                &.active {
+                    img {
+                        content: url("../../../../images/enterprise-ecard-hover.png");
+                    }
+                }
+
+                &.active {
+                  &::after{
+                    content: url("../../../../images/selector-middle.png");
+                    position: absolute;
+                    bottom: -10px;
+                    left: 0;
+                    margin: -7px;
+                    right: 0;
+                  }
+                }
+            }
+        }
+
+        .advertising{
+            @include breakpoint-min(tablet){
+                img{
+                    margin-left: auto;
+                }
+                &:hover,
+                &.active {
+                    img{
+                        content: url("../../../../images/advertising-ecard-hover.png");
+
+                    }
+                }
+
+                &.active {
+                  &::after{
+                    content: url("../../../../images/selector.png");
+                    position: relative;
+                    top: 62%;
+                    left: -85%;
+                    transform: scaleX(-1);
+                    margin: -7px;
+                  }
+                }
+            }
+        }
+    }
+
+  .ecard-wrapper {
+    height: 480px;
+
+    iframe {
+      background-color: transparent;
+      display: none;
+      border: none;
+
+      &.active {
+        display: block;
+      }
+    }
+  }
+
+    .tab-button{
+        display: flex;
+        padding: 0;
+        padding-top: 12px;
+        padding-bottom: 0px;
+        width: 200px;
+        margin-bottom: 12px;
+        border-radius: 0;
+        border: 3px solid transparent;
+      position: relative;
+
+      &.active {
+        border-bottom: 3px solid $primaryBackgroundColor;
+        color: $primaryColor;
+      }
+
+        @include breakpoint-max(mobile-big){
+            flex-direction: column;
+            align-items: center;
+            font-size: 14px;  
+            margin-left: auto;
+            margin-right: auto;
+            width: 100%;
+
+            &:focus{
+                background-color: $primaryBackgroundColor;
+                border-radius: 0;
+                border-color: $primaryColor;
+                color: white;    
+            } 
+        }
+
+        img{
+            height: 30px;
+            width: 30px;
+            margin: 20px;       
+        }
+    }
+
+    @include breakpoint-max(mobile-big){
+        width: 80vw;     
+       
+    }
+
+}
+
+.features-listing{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    max-height: 100px;
+    margin: auto;
+    list-style: circle;
+    font-family: $mainFont;
+
+    @include breakpoint-max(tablet){
+        flex-direction: column;
+        flex-wrap: nowrap;
+        max-height: fit-content;
+        font-size: 18px;
+
+        li{
+            margin-left: 10px;
+            margin-right: 0;
+        }
+    }
+
+    &>*{
+        flex: 1 1 30%;
+        margin: 10px;
+        margin-left: 100px;
+        margin-right: -50px;
+    
+    }
+}
+
+

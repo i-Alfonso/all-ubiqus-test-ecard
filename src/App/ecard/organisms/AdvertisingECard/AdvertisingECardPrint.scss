@@ -1,0 +1,143 @@
+@import "../../../../sass/variables";
+
+.print-container-advertising {
+  display: flex;
+  flex-direction: row;
+
+  .ecard-front,
+  .ecard-back {
+    height: 5cm;
+    width: 9cm;
+    background-color: $defaultBgColor;
+    display: flex;
+  }
+
+  .ecard-front {
+    border-right: dotted 1px rgb(219, 219, 219);
+    text-align: center;
+    .custom-text {
+      font-size: 0.3cm;
+    }
+
+    .list{
+      max-height: 0.8cm;
+      display: flex;
+      flex-flow: column wrap;
+      text-align: left;
+      margin-left: 0.5cm;
+    }
+
+    p{
+      margin: 0.2cm;
+    }
+  }
+
+  .ecard-back {
+    flex-direction: row;
+
+    .column-wrapper {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 100%;
+
+      .company-logo {
+        height: 1.5cm;
+      }
+
+      .name {
+        font-weight: bold;
+      }
+
+      .profession{
+        margin-bottom: 0.5cm;
+      }
+
+      .profession-occupation {
+        font-size: 0.25cm;
+      }
+
+      .contact {
+        align-self: flex-start;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        font-size: 0.25cm;
+        margin-top: auto;
+        margin-bottom: 0.2cm;
+        margin-left: 0.2cm;
+        justify-content: space-between;
+        height: 100%;
+
+        .phone,
+        .email,
+        .address {
+          display: flex;
+          flex-direction: row;
+          margin-bottom: 0;
+          margin-left: 0;
+          margin-top: 0.1cm;
+        }
+
+        a {
+          margin-right: 0.1cm;
+          text-decoration: none;
+          color: black;
+          display: flex;
+          align-items: center;
+          width: max-content;
+        }
+
+        .ecard-icon {
+          height: 0.3cm;
+          width: 0.3cm;
+          margin-right: 0.1cm;
+        }
+      }
+
+      .qr-code{
+        align-self: flex-end;
+        height: 1.3cm;
+        width: 1.3cm;
+      }
+
+      .accounts-wrapper {
+        display: flex;
+        flex-direction: column;
+        margin-top: 0.2cm;
+        font-size: 0.3cm;
+        margin-left: 0.4cm;
+
+        .account {
+          display: flex;
+          flex-direction: row;
+          margin-bottom: 0.1cm;
+          margin-top: 0.1cm;
+
+          .icon {
+            height: 0.3cm;
+            width: 0.3cm;
+            margin-right: 0.2cm;
+          }
+        }
+      }
+
+      .webpage-link {
+        font-size: 0.35cm;
+        margin-top: auto;
+        font-weight: bolder;
+        margin-bottom: 0.2cm;
+        margin-left: 0.4cm;
+      }
+    }
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .component {
+    margin-left: 0.2cm;
+    margin-right: 0.2cm;
+  }
+}

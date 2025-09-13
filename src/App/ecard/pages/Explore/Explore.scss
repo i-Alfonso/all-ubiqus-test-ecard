@@ -1,0 +1,232 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.explore{
+  .header{
+    position: fixed;
+    width: 100%;
+  }
+}
+.page-content {
+  display: flex;
+  flex-direction: column;
+  padding-left: 10vw;
+  padding-right: 10vw;
+  padding-top: 110px;
+  padding-bottom: 50px;
+
+  @include breakpoint-max(tablet){
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+
+  @include breakpoint-max(mobile-big) {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+
+  @include breakpoint-max(mobile) {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .search-bar-wrapper {
+    display: flex;
+    align-self: flex-start;
+    border: solid 1px darkgray;
+    border-radius: 2px;
+
+    @include breakpoint-max(mobile){
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .search-bar {
+      font-size: 20px;
+      padding: 0;
+      padding-left: 5px;
+      height: 36px;
+      font-family: $mainFont;
+      border: none;
+    }
+
+    .search-button {
+      height: 36px;
+      width: 36px;
+      background: $defaultBgColor url("../../atoms/images/search-icon.png") no-repeat;
+      border: none;
+      cursor: pointer;
+    }
+  }
+  a{
+    margin: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    text-decoration: none;
+  }
+
+  .ecards-container{
+    display: flex;
+    flex-flow: row wrap;
+    max-width: 1080px;
+    align-items: flex-start;
+    margin: auto;
+    margin-top: 100px;
+  }
+
+  .ecard-thumbnail{
+    width: 343px;
+    height: 190px;
+    display: flex;
+
+    @include breakpoint-max(tablet){
+      width: 260px;
+      height: 144px;
+    }
+    
+
+    .ecard-front{
+      display: flex;
+      color: black;
+      
+      background-color: $defaultBgColor;
+      flex-direction: column;
+      width: 100%;
+      height: 100%;
+
+      .webpage-link{
+        font-size: 14px;
+      }
+    }
+
+    .custom-text{
+      font-size: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      margin-top: auto;
+      margin-bottom: auto;
+
+      h2, p{
+        margin: 5px;
+      }
+
+      @include breakpoint-max(tablet){
+        font-size: 10px;
+        justify-content: normal;
+        margin-top: 5px;
+        margin-bottom: 5px;
+      }
+
+      ul{
+        max-height: 50px;
+        @include breakpoint-max(tablet){
+          max-height: 25px;
+        }
+      }
+
+      .list{
+        display: flex;
+        flex-flow: column wrap;
+        margin-top: 5px;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 5px;
+        max-height: 40px;
+        text-align: left;
+
+        @include breakpoint-max(tablet){
+          max-height: 25px;
+        }
+
+        li{
+          margin-left: 20px;
+          @include breakpoint-max(tablet){
+              margin-left: 0;
+          }
+      }
+      }
+      
+    }
+
+    .personal{
+      .name{
+        margin-top: 80px;
+        font-weight: bolder;
+        font-size: 22px;
+        @include breakpoint-max(tablet){
+          margin-top: 65px;
+          font-size: 18px;
+        }
+      }
+
+      .profession{
+        @include breakpoint-max(tablet){
+          margin-top: 0;
+        }
+
+        &-occupation{
+          font-size: 14px;
+          @include breakpoint-max(tablet){
+            font-size: 12px;
+          }
+        }
+
+        &-license{
+          font-size: 14px;
+          @include breakpoint-max(tablet){
+            font-size: 12px;
+          }
+        }
+      }
+
+      
+
+      p{
+        
+        @include breakpoint-max(tablet){
+          margin-bottom: 2px;
+          margin-top: 2px;
+        }
+      }
+    }
+
+    .webpage-link{
+      text-align: center;
+      font-weight: bolder;
+      @include breakpoint-max(tablet){
+        font-size: 12px;
+      }
+    }
+
+    .company-logo{
+      height: 100px;
+
+      @include breakpoint-max(tablet){
+        height: 80px;
+      }
+    }
+  }
+
+  .load-more-wrapper{
+    display: flex;
+    margin-bottom: 20px;
+
+    .load-more-button{
+      font-family: $mainFont;
+      align-self: center;
+      margin: auto;
+      margin-top: 20px;
+      font-size: 22px;
+      padding: 15px;
+      padding-left: 25px;
+      padding-right: 25px;
+      background-color: rgb(80, 170, 23);
+      color: white;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+    }
+  }
+}

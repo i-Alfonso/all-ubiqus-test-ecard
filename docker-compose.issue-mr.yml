@@ -1,0 +1,30 @@
+##
+# Operational services to run the application in your local environment.
+##
+version: '3.1'
+
+services:
+  # Container to run Nginx
+  ecard-issue-mr---:
+    build:
+      network: host
+      context: .
+      target: prod-build-from-host
+    image: ${DOCKER_COMPOSE_IMAGE}_ecard:${GITFLOW_FEATURE_BRANCH}
+    env_file:
+      - env/issue-mr.env
+    hostname: "${GITFLOW_DOMAIN_SITE}"
+    container_name: "web_site_ubiqusme_${GITFLOW_FEATURE_BRANCH}"
+    environment:
+      VIRTUAL_HOST: "${GITFLOW_DOMAIN_SITE}"
+      LETSENCRYPT_HOST: "${GITFLOW_DOMAIN_SITE}"
+    networks:
+      - service-tier
+    volumes:
+      - ${NPM_CACHE_FOLDER}:/root/.npm
+
+networks:
+  service-tier:
+      name: service-tier
+      external: true
+

@@ -1,0 +1,94 @@
+{
+  "app.title": "En español",
+  "app.tagline": "el tagline",
+
+  "about-us" : "Sobre nosotros",
+  "contact" : "Contacto",
+  "sign-in/sign-up" : "Iniciar sesión",
+  "language" : "Lenguaje",
+
+  "punchline" : "¡Tu <span>presencia</span> digital, online!",
+  "heading-paragraph" : "Nulla quis lorem ut libero malesuada feugiat. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. Sed porttitor lectus nibh. ¡Consigue tu cuenta gratis ya o inicia sesión!",
+
+  "personal" : "Personal",
+  "enterprise" : "Empresarial",
+  "advertising" : "Publicitaria",
+
+  "personal-description" : "Español: Eligendi adipisci expedita aspernatur at est minima debitis ut. Itaque labore quia sapiente. Voluptas blanditiis reiciendis consequuntur doloribus. Eligendi adipisci expedita aspernatur at est minima debitis ut. Itaque labore quia sapiente. Voluptas blanditiis reiciendis consequuntur doloribus.",
+  "enterprise-description" : "Español: Doggo ipsum blop dat tungg tho very hand that feed shibe maximum borkdrive very taste wow, adorable doggo ur givin me a spook wrinkler super chub, clouds adorable doggo noodle horse. Doggo ipsum blop dat tungg tho very hand that feed shibe maximum borkdrive very taste wow, adorable doggo ur givin me a spook wrinkler super chub, clouds adorable doggo noodle horse.",
+  "advertising-description" : "Español: Voluptatum qui et ex corrupti id dolorem rerum et. Accusantium tempora corporis qui. Ut corporis perspiciatis soluta quaerat eum et. Natus beatae dolorum consequuntur. Voluptatum qui et ex corrupti id dolorem rerum et. Accusantium tempora corporis qui. Ut corporis perspiciatis soluta quaerat eum et. Natus beatae dolorum consequuntur.",
+
+  "personal-description-listing" : "[\"Español lorem ipsum\", \"Español personal card\", \"Español dolor sit amet\", \"Español doggo ipsum\"]",
+  "enterprise-description-listing" : "[\"Español enterprise card\", \"Español lorem ipsum\", \"Español dolor sit amet\"]",
+  "advertising-description-listing" : "[\"Español lorem ipsum dolor sit amet\", \"Español lorem ipsum\", \"Español advertising card sit amet\"]",
+
+  "call-to-action" : "¡Consigue una cuenta gratis!",
+  "cta-paragraph" : "¿Preguntas? <a>Inicia sesión</a> o contáctanos",
+
+
+
+  "full-name" : "Nombre completo",
+  "full-name-error" : "Por favor revise su nombre, no debe contener números y debe ser menor a 48 caracteres.",
+  "full-name-aria" : "Introduzca su nombre completo",
+
+  "email-address" : "Email",
+  "email-address-error" : "Por favor asegúrese de que su email está en el formato: name@domain.com",
+  "email-address-aria" : "Introduzca su dirección de email",
+
+  "contact-number" : "Número de contacto (+22 222 222 2222)",
+  "contact-number-error" : "Por favor no introduzca letras ni símbolos, el número debe empezar con el código de salida de su país sin el símbolo (+).",
+  "contact-number-aria" : "Introduzca su número de teléfono",
+
+  "contact-form-topic" : "[\"Elija un tema\", \"Personal\", \"Empresarial\", \"Publicitaria\"]",
+
+  "comment-box" : "Preguntas/Comentarios",
+  "comment-box-aria" : "Escriba cualquier pregunta o comentario que tenga",
+
+  "email-me-info" : "Mándame más información útil",
+  "agree-to-terms" : "Acepto los <a>Términos y Condiciones</a> de Ubiqus.me",
+
+  "submit" : "Contáctanos",
+
+
+
+  "terms-of-service" : "Términos y Condiciones",
+  "privacy-policy" : "Política de privacidad",
+
+  "copyright-notice" : "Todos los derechos reservados",
+
+
+
+
+
+  "404-description" : "No se encontró la página",
+  "404-return" : "Volver a la página principal",
+
+
+
+
+
+  "privacy-policy-heading" : "<span>Política de privacidad</span>",
+
+  "privacy-policy-1" : "Qué información recolectamos",
+  "privacy-policy-1-p" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin suscipit viverra sapien. Etiam faucibus volutpat odio, vitae rhoncus justo tristique in. Vivamus ac sollicitudin dolor. Donec a finibus neque, in dignissim nisi. Ut id dolor gravida, feugiat magna nec, vehicula sapien. Mauris laoreet sed metus id pulvinar. Phasellus fringilla vel magna vel finibus. Etiam id imperdiet dui, ut pretium felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam pharetra, urna ut finibus ornare, nisi ipsum pulvinar mauris, id hendrerit urna lectus cursus libero. Phasellus aliquet nulla felis, eu placerat odio molestie eget. Etiam nisl urna, maximus sit amet eros at, imperdiet ultricies leo. Mauris laoreet vitae justo in sodales. Nullam luctus mi sollicitudin, mattis risus ac, molestie nibh. Mauris sollicitudin consectetur consequat. Aliquam dui nibh, auctor eget facilisis eu, feugiat eu sapien. Nullam fermentum condimentum leo, at lacinia massa pellentesque ac. Aliquam sed augue arcu. Donec vel euismod nulla, a dictum metus. Etiam a turpis sem. Nullam interdum a ante eu imperdiet. Ut sed mauris et eros faucibus consequat. Nunc gravida euismod tincidunt. Nullam eros metus, ultrices sed orci a, accumsan facilisis tellus.",
+
+  "privacy-policy-2" : "Cómo usamos la información",
+  "privacy-policy-2-p" : "Duis quis mattis eros. Maecenas non nulla ac lectus ultricies porta. Suspendisse ac felis mollis, pretium nibh et, ornare lacus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Suspendisse ultrices, eros suscipit euismod mattis, urna purus hendrerit ligula, feugiat venenatis sapien nisi imperdiet mauris. Pellentesque blandit id elit ac ornare. Donec scelerisque velit malesuada dui euismod dignissim. In lacinia nibh sed nisl volutpat, et tincidunt magna commodo. Vestibulum placerat tortor at arcu eleifend rutrum. Nunc quis risus et orci elementum ultricies pretium ac nisi. Nam mi massa, lacinia eget scelerisque at, posuere a libero. Nunc et ultrices magna. Integer bibendum dui ut sapien vulputate placerat. Ut viverra, dolor eu iaculis auctor, eros eros venenatis nisl, mattis fringilla enim libero egestas dolor. Nam sit amet tincidunt orci. Suspendisse mollis interdum tellus, ut ornare quam. In vitae aliquet turpis. Mauris facilisis tincidunt diam, eu vestibulum massa mattis quis. Sed consectetur nibh eget elit fermentum, nec molestie neque sollicitudin. Donec pretium felis in justo luctus, vel convallis velit volutpat.",
+
+  "privacy-policy-3" : "Cómo compartimos la información",
+  "privacy-policy-3-p" : "Quisque fringilla pharetra lacus, vel venenatis arcu tempor in. Nulla blandit quam sapien, id tincidunt sapien efficitur ac. Morbi rhoncus augue eget sapien feugiat sagittis. Integer tincidunt luctus rutrum. Nunc ex diam, volutpat in mi id, auctor cursus magna. Etiam aliquet feugiat velit nec laoreet. Vestibulum leo risus, ornare vel libero id, faucibus volutpat metus. Vestibulum nec erat congue, dignissim turpis id, faucibus sapien. Pellentesque augue massa, mollis sit amet lorem nec, porta feugiat est. Pellentesque ut fermentum nibh. Curabitur efficitur nibh metus, sit amet gravida ligula ornare eu. Nulla non nisl metus. Donec tincidunt aliquet arcu eget blandit. Donec efficitur dapibus ultrices. Proin id lobortis diam. Fusce cursus felis id ligula porttitor, vitae fringilla erat varius. Quisque consequat, justo in fermentum feugiat, dui tortor ultricies tellus, at commodo diam felis eu ex. Nunc ac mauris sit amet risus efficitur porta. Cras in dignissim justo. Sed mollis, urna ut laoreet accumsan, dui augue condimentum tortor, et sodales mi tortor a est. Nunc tincidunt posuere feugiat. Cras ante nisi, sodales non eros id, mollis porta magna. Phasellus nec risus nulla. Quisque maximus nec urna a porta.",
+
+
+
+
+  "terms-of-service-heading" : "<span>Términos y Condiciones</span>",
+
+  "tos-1" : "Uso apropiado",
+  "tos-1-p" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin suscipit viverra sapien. Etiam faucibus volutpat odio, vitae rhoncus justo tristique in. Vivamus ac sollicitudin dolor. Donec a finibus neque, in dignissim nisi. Ut id dolor gravida, feugiat magna nec, vehicula sapien. Mauris laoreet sed metus id pulvinar. Phasellus fringilla vel magna vel finibus. Etiam id imperdiet dui, ut pretium felis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam pharetra, urna ut finibus ornare, nisi ipsum pulvinar mauris, id hendrerit urna lectus cursus libero. Phasellus aliquet nulla felis, eu placerat odio molestie eget. Etiam nisl urna, maximus sit amet eros at, imperdiet ultricies leo. Mauris laoreet vitae justo in sodales. Nullam luctus mi sollicitudin, mattis risus ac, molestie nibh. Mauris sollicitudin consectetur consequat. Aliquam dui nibh, auctor eget facilisis eu, feugiat eu sapien. Nullam fermentum condimentum leo, at lacinia massa pellentesque ac. Aliquam sed augue arcu. Donec vel euismod nulla, a dictum metus. Etiam a turpis sem. Nullam interdum a ante eu imperdiet. Ut sed mauris et eros faucibus consequat. Nunc gravida euismod tincidunt. Nullam eros metus, ultrices sed orci a, accumsan facilisis tellus.",
+
+  "tos-2" : "Descargo de responsabilidad",
+  "tos-2-p" : "Duis quis mattis eros. Maecenas non nulla ac lectus ultricies porta. Suspendisse ac felis mollis, pretium nibh et, ornare lacus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Suspendisse ultrices, eros suscipit euismod mattis, urna purus hendrerit ligula, feugiat venenatis sapien nisi imperdiet mauris. Pellentesque blandit id elit ac ornare. Donec scelerisque velit malesuada dui euismod dignissim. In lacinia nibh sed nisl volutpat, et tincidunt magna commodo. Vestibulum placerat tortor at arcu eleifend rutrum. Nunc quis risus et orci elementum ultricies pretium ac nisi. Nam mi massa, lacinia eget scelerisque at, posuere a libero. Nunc et ultrices magna. Integer bibendum dui ut sapien vulputate placerat. Ut viverra, dolor eu iaculis auctor, eros eros venenatis nisl, mattis fringilla enim libero egestas dolor. Nam sit amet tincidunt orci. Suspendisse mollis interdum tellus, ut ornare quam. In vitae aliquet turpis. Mauris facilisis tincidunt diam, eu vestibulum massa mattis quis. Sed consectetur nibh eget elit fermentum, nec molestie neque sollicitudin. Donec pretium felis in justo luctus, vel convallis velit volutpat.",
+
+  "tos-3" : "Leyes",
+  "tos-3-p" : "Quisque fringilla pharetra lacus, vel venenatis arcu tempor in. Nulla blandit quam sapien, id tincidunt sapien efficitur ac. Morbi rhoncus augue eget sapien feugiat sagittis. Integer tincidunt luctus rutrum. Nunc ex diam, volutpat in mi id, auctor cursus magna. Etiam aliquet feugiat velit nec laoreet. Vestibulum leo risus, ornare vel libero id, faucibus volutpat metus. Vestibulum nec erat congue, dignissim turpis id, faucibus sapien. Pellentesque augue massa, mollis sit amet lorem nec, porta feugiat est. Pellentesque ut fermentum nibh. Curabitur efficitur nibh metus, sit amet gravida ligula ornare eu. Nulla non nisl metus. Donec tincidunt aliquet arcu eget blandit. Donec efficitur dapibus ultrices. Proin id lobortis diam. Fusce cursus felis id ligula porttitor, vitae fringilla erat varius. Quisque consequat, justo in fermentum feugiat, dui tortor ultricies tellus, at commodo diam felis eu ex. Nunc ac mauris sit amet risus efficitur porta. Cras in dignissim justo. Sed mollis, urna ut laoreet accumsan, dui augue condimentum tortor, et sodales mi tortor a est. Nunc tincidunt posuere feugiat. Cras ante nisi, sodales non eros id, mollis porta magna. Phasellus nec risus nulla. Quisque maximus nec urna a porta."
+}

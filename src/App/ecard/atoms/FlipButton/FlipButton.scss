@@ -1,0 +1,22 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.flip-button {
+  background: center transparent no-repeat url("../../atoms/images/flip-button.png");
+  background-size: 50px;
+  border: none;
+  margin: auto;
+  margin-bottom: 0;
+  margin-top: 10px;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+
+  @include breakpoint-max(tablet) {
+    display: none;
+  }
+}
+
+.loading {
+  display: none;
+}

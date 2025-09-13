@@ -1,0 +1,21 @@
+{
+  "en": {
+    "ubiqusContactURL": "https://dev.site.ubiqus.me/#contact-us",
+    "ubiqusAboutURL": "https://dev.site.ubiqus.me/#html",
+    "termsAndConditionsURL": "https://dev.site.ubiqus.me/tos/",
+    "privacyPolicyURL": "https://dev.site.ubiqus.me/privacy-policy/",
+    "ubiqusHomepageURL": "https://dev.site.ubiqus.me/"
+  },
+  "es": {
+    "ubiqusContactURL": "https://dev.site.ubiqus.me/es/#contact-us",
+    "ubiqusAboutURL": "https://dev.site.ubiqus.me/es/#html",
+    "termsAndConditionsURL": "https://dev.site.ubiqus.me/es/tos/",
+    "privacyPolicyURL": "https://dev.site.ubiqus.me/es/privacy-policy/",
+    "ubiqusHomepageURL": "https://dev.site.ubiqus.me/es"
+  },
+
+  "knownLangs":[
+    "en",
+    "es"
+  ]
+}

@@ -1,0 +1,70 @@
+$defaultFontColor: #0b0b0b;
+$defaultBgColor: #e7e7e7;
+$ubiqusGreen: rgb(107, 227, 31);
+
+//General variables
+$primaryColor: rgb(107, 227, 31);
+$primaryBackgroundColor:rgb(80, 170, 23);
+$mobileBreakpoint: 720px;
+
+//Font variables
+$mainFont: "Lato", sans-serif;
+$fontSize: 16px;
+$menuFontSize: 18px;
+
+//Inclination of the background color stripes, 180deg = completely horizontal
+//pageBackgroundNotch < 180deg = rotate counter clock-wise
+$pageBackgroundNotch: 177deg;
+
+//Inclination of the background color stripes, 180deg = completely horizontal
+//pageBackgroundNotch < 180deg = rotate counter clock-wise
+$pageBackgroundNotch: 177deg;
+
+// Media Query Ranges
+$breakpoint-map: (
+        mobile: (
+                min-width: 0,
+                max-width: 539px,
+        ),
+        mobile-big: (
+                min-width: 540px,
+                max-width: 767px,
+        ),
+
+        ecard-max-width: (
+                min-width: 0,
+                max-width: 648px
+        ),
+
+        max-width-features-menu-open:(
+                min-width: 0,
+                max-width: 1130px
+        ),
+
+        sidebar-max-height: (
+                min-height: 0,
+                max-height: 328px
+        ),
+
+        mobile-landscape:(
+                min-width: 540px,
+                max-width: 920px,
+        ),
+        tablet: (
+                min-width: 768px,
+                max-width: 1023px,
+
+        ),
+        laptop: (
+                min-width: 1024px,
+                max-width: 1279px,
+        ),
+        desktop: (
+                min-width: 1280px,
+                max-width: 1439px,
+        ),
+        wide: (
+                min-width: 1440px,
+                max-width: null,
+        ),
+);

@@ -1,0 +1,135 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 575px;
+    height: fit-content;
+    padding: 10px;
+    @include breakpoint-max(mobile-big){
+        width: 80vw;
+    }
+
+    .row-wrapper{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        margin-top: 10px;
+
+        @include breakpoint-max(tablet){
+            flex-direction: column;
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+
+        .field-wrapper{
+            display: flex;
+            flex-direction: column;
+            margin-right: 10px; 
+            width: 100%;  
+
+            .form-field{
+                font-family: $mainFont;
+                
+                height: 40px;
+                padding: 10px;
+                width: 100%;
+
+                @include breakpoint-max(tablet){
+                    margin-bottom: 10px;
+                }
+            }
+
+            .select-menu{
+                
+                color: rgb(114, 114, 114);
+
+                &:focus{
+                    color: black;
+                }
+            }
+
+  
+
+        }
+
+        .checkboxes{
+            flex: 2;
+        }
+
+        .captcha{
+            flex: 1;
+        }
+    }
+
+    .checkbox-container{
+        @include breakpoint-max(mobile-big){
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    
+
+    
+
+    .checkbox-wrapper{
+        display: flex;
+        margin-top: 5px;
+        align-items: center;
+
+        .checkbox{
+            margin: 2px;
+            margin-right: 10px;
+
+            &:hover{
+                cursor: pointer;
+            }
+
+            &-label{
+                font-size: 14px;
+                @include breakpoint-max(tablet){
+                    font-size: 15px;
+                }
+            }
+
+            @include breakpoint-max(tablet){
+                margin-left: 5px;
+                margin-bottom: 5px;
+                min-height: 16px;
+                min-width: 16px;
+            }
+        }
+
+        .anchor{
+            color: $primaryBackgroundColor;
+            &:hover{
+                cursor: pointer;
+            }
+        }
+
+    }
+
+    textarea{
+        resize: none;
+        padding: 10px;
+        width: 100%;
+        font-family: $mainFont;
+        margin-right: 10px;
+        
+    }
+
+    .submit{
+        margin: auto;
+        margin-top: 20px;
+    }
+
+    p{
+        font-size: 14px;
+        color: red;
+        margin-bottom: 5px;
+    }
+}

@@ -1,0 +1,94 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.sidebar-wrapper {
+  position: relative;
+  margin: auto;
+  margin-top: auto;
+  margin-bottom: 10px;
+  z-index: 8;
+  height: 360px;
+  margin-left: -52px;
+  right: -52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @include breakpoint-max(tablet) {
+    margin-left: auto;
+    margin-right: -52px;
+    margin-top: auto;
+    margin-bottom: auto;
+    left: -52px;
+    flex-direction: column-reverse;
+
+    @include breakpoint-max(mobile-landscape) {
+      @media (orientation: landscape) {
+        left: 0;
+        right: auto;
+        top: 0;
+        z-index: 999;
+        margin: 5px;
+        position: absolute;
+        height: 97%;
+      }
+    }
+  }
+
+  @include breakpoint-max(mobile) {
+    width: 97%;
+    margin: 5px;
+    height: fit-content;
+    margin-bottom: 5px;
+    left: auto;
+    right: auto;
+    bottom: 0;
+    flex-direction: row-reverse;
+    margin-top: auto;
+    position: fixed;
+  }
+
+  .sidebar-buttons-wrapper {
+    display: flex;
+    flex-direction: column;
+
+    @include breakpoint-max(mobile) {
+      flex-direction: row;
+      margin: auto;
+      margin-right: 0;
+    }
+
+    .sidebar-button {
+      @include breakpoint-max(tablet) {
+        margin-bottom: 0;
+        margin-top: 12px;
+      }
+
+      @include breakpoint-max(mobile-landscape){
+        @media (orientation: landscape) {
+          margin-top: 2vh;
+        }
+      }
+
+      @include breakpoint-max(mobile) {
+        margin-top: 0;
+        margin-left: 6px;
+      }
+
+      @include breakpoint-height-max(sidebar-max-height){
+        @media (orientation: landscape){
+          height: 12vh;
+          width: 12vh;
+          background-size: 70%;
+        }
+        
+      }
+    }
+  }
+}
+
+.fullscreen-sidebar{
+  @include breakpoint-max(mobile) {
+    bottom: 0;
+  }
+}

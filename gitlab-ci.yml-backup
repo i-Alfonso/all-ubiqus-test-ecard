@@ -1,0 +1,61 @@
+build-issue-mr-env:
+  stage: build
+  only:
+    refs:
+      - merge_requests
+    variables:
+      - $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == "develop" || $CI_MERGE_REQUEST_TARGET_BRANCH_NAME =~ /^develop\/.*$/ || $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == "master" || $CI_MERGE_REQUEST_TARGET_BRANCH_NAME =~ /^master\/.*$/
+  script:
+    - echo "This job deploys something from the $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME branch."
+    - export DOMAIN_SITE=ecard.ubiqus.me
+    - export DOMAIN_STORYBOOK=
+    - bin/issue-mr-build.sh
+
+deploy-develop-prod:
+  stage: deploy
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "develop"'
+      when: always
+    - when: never  
+  tags:
+    - static-sites
+    - dev
+    - prod
+  script:
+    - pwd; ls -la
+    - echo "This job deploys something from the $CI_COMMIT_BRANCH branch."
+    - bin/dev-down.sh
+    - bin/dev-up.sh
+    - docker ps
+    - docker images
+
+clean-up-develop:
+  stage: build
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "develop" || $CI_COMMIT_BRANCH == "master"'
+      when: always
+    - when: never  
+  tags:
+    - static-sites
+    - dev
+  script:
+    - echo "This job deploys something from the $CI_COMMIT_BRANCH branch."
+    - export DOMAIN_SITE=ecard.ubiqus.me
+    - export DOMAIN_STORYBOOK=
+    - bin/issue-mr-cleanup.sh
+
+deploy-prod:
+  stage: deploy
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master"'
+      when: always
+    - when: never   
+  tags:
+    - static-sites
+    - prod
+  script:
+    - pwd; ls -la
+    - echo "This job deploys something from the $CI_COMMIT_BRANCH branch."
+    - bin/prod-down.sh
+    - bin/prod-up.sh
+    - docker ps

@@ -1,0 +1,175 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.print-container-personal {
+  display: flex;
+  flex-direction: row;
+  margin: auto;
+
+  @page {
+    margin-top: 5cm;
+  }
+
+  .print-bg{
+    position: absolute;
+    z-index: -5;
+    width: 50%;
+    height: 5cm;
+    top: 0;
+    left: 0;
+    border: none;
+  }
+
+  .back-bg{
+    left: 50%;
+  }
+
+  .ecard-front,
+  .ecard-back {
+    height: 5cm;
+    width: 9cm;
+    display: flex;
+    flex-direction: column;
+
+    .component{
+      z-index: 5;
+    }
+
+    .contact{
+      z-index: 5;
+    }
+  }
+
+  .ecard-front{
+    border-right: dotted 1px rgb(219, 219, 219);
+    .name {
+      font-weight: bolder;
+      font-size: 0.5cm;
+      text-align: right;
+      margin-top: auto;
+      margin-bottom: 0;
+    }
+  }
+
+  .ecard-back{
+    .row-wrapper{
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .webpage-link{
+      margin-top: auto;
+      margin-bottom: 0.2cm;
+      text-align: center;
+      font-size: 0.4cm;
+      font-weight: bold;
+    }
+
+    #print-bg-container-back{
+      height: 5cm;
+      width: 9cm;
+      margin-top: -5cm;
+    }
+  }
+
+  .component {
+    margin-left: 0.5cm;
+    margin-right: 0.5cm;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .profession {
+    font-size: 0.4cm;
+    align-self: flex-end;
+    margin-top: 0.1cm;
+    text-align: right;
+
+    &-occupation {
+      margin-bottom: 0.2cm;
+      min-width: 5cm;
+      max-height: 18px;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    &-license {
+      font-size: 0.35cm;
+    }
+  }
+
+  .contact {
+    align-self: flex-start;
+    font-size: 0.30cm;
+    margin-top: 0.2cm;
+    margin-bottom: 0.2cm;
+
+    .phone,
+    .email,
+    .address {
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 0.1cm;
+      margin-top: 0.1cm;
+    }
+
+    a {
+      margin-right: 0.1cm;
+      text-decoration: none;
+      color: black;
+      display: flex;
+      align-items: center;
+    }
+
+    .ecard-icon {
+      height: 0.4cm;
+      width: 0.4cm;
+      margin-right: 0.1cm;
+    }
+  }
+
+  .accounts-wrapper{
+    display: flex;
+    flex-direction: column;
+    margin-top: 0.5cm ;
+    max-width: 3.5cm;
+
+    .account{
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 0.1cm;
+      margin-top: 0.1cm;
+
+      
+      p{
+        max-width: 3.5cm;
+        min-width: 2cm;
+        word-wrap: break-word;
+      }
+
+      .icon{
+        height: 0.5cm;
+        margin-right: 0.2cm;
+      }
+    }
+  }
+
+  .qr-code{
+    height: 3cm;
+    width: 3cm;
+    margin-top: 0.5cm;
+  }
+
+  .center{
+    margin-left: auto;
+  }
+
+  .qr-only{
+    margin-top: 0.5cm;
+    margin-bottom: 1.5cm;
+  }
+}

@@ -1,0 +1,129 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.ecard-page {
+  .personal {
+    .name {
+      @include breakpoint-max(mobile-landscape) {
+        @media (orientation: landscape) {
+          font-size: 10vh;
+          margin-top: 40vh;
+        }
+      }
+      @include breakpoint-max(mobile) {
+        margin-top: 42vh;
+        font-size: 8vw;
+      }
+    }
+
+    .profession {
+      @include breakpoint-max(mobile) {
+        justify-content: flex-start;
+      }
+
+      &-license {
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            font-size: 6vh;
+          }
+        }
+
+        @include breakpoint-max(mobile) {
+          font-size: 5vw;
+          margin-top: 5vh;
+        }
+      }
+
+      &-occupation {
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            font-size: 6vh;
+          }
+        }
+
+        @include breakpoint-max(mobile) {
+          font-size: 5vw;
+        }
+      }
+    }
+  }
+
+  .personal-back {
+    .column-wrapper {
+      @include breakpoint-max(mobile) {
+        flex-direction: column;
+        margin-top: 0;
+        height: 100%;
+      }
+    }
+
+    .social-media-links {
+      @include breakpoint-max(mobile-landscape) {
+        @media (orientation: landscape) {
+          margin-top: 2vh;
+          margin-bottom: 2vh;
+        }
+      }
+
+      @include breakpoint-max(mobile) {
+        margin-top: auto;
+        margin-bottom: 10vh;
+        display: flex;
+        flex-direction: row;
+      }
+
+      .social-media-icon {
+        @include breakpoint-max(mobile-landscape) {
+          @media (orientation: landscape) {
+            height: 12vh;
+            width: 12vh;
+            margin: 1vh;
+          }
+        }
+        @include breakpoint-max(mobile) {
+          height: 10vw;
+          width: 10vw;
+          margin: 1vw;
+        }
+      }
+    }
+
+    .contact {
+      @include breakpoint-max(mobile-landscape) {
+        @media (orientation: landscape) {
+          font-size: 6vh;
+        }
+      }
+      @include breakpoint-max(mobile) {
+        margin-top: 0;
+        margin-bottom: 10vh;
+        font-size: 5vw;
+      }
+
+      .phone-data {
+        @include breakpoint-max(mobile) {
+          margin-bottom: 0;
+          margin-top: 10px;
+        }
+      }
+    }
+
+    .webpage-link {
+      @include breakpoint-max(mobile-landscape) {
+        @media (orientation: landscape) {
+          font-size: 6.5vh;
+        }
+      }
+      @include breakpoint-max(mobile) {
+        font-size: 6vw;
+        margin-bottom: 1vh;
+      }
+    }
+
+    .static {
+      @include breakpoint-max(mobile) {
+        margin-bottom: 10px;
+      }
+    }
+  }
+}

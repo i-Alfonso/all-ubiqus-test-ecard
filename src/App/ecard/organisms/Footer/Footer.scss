@@ -1,0 +1,74 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.footer {
+  color: gray;
+  min-height: 50px;
+  display: flex;
+  flex-direction: row;
+  font-size: 14px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+
+  @include breakpoint-max(tablet) {
+    flex-direction: column;
+    min-height: 140px;
+  }
+
+  &-wrapper {
+    margin-left: 10px;
+    display: flex;
+    justify-content: flex-end;
+
+    @include breakpoint-max(tablet) {
+      flex-direction: column-reverse;
+      align-items: center;
+      margin: auto;
+    }
+  }
+
+  &-ad-wrapper {
+    position: relative;
+    width: 350px;
+    height: 60px;
+    margin-left: 20px;
+    bottom: 20px;
+    right: 20px;
+    background-color: gray;
+
+    @include breakpoint-max(tablet) {
+      position: static;
+      margin: auto;
+      margin-bottom: 10px;
+    }
+
+    @include breakpoint-max(mobile) {
+      width: 250px;
+      height: 50px;
+      
+      
+    }
+  }
+
+  .separator {
+    @include breakpoint-max(tablet) {
+      display: none;
+    }
+  }
+
+  .footer-link {
+    text-decoration: none;
+    color: gray;
+  }
+
+  .text {
+    margin: 7px;
+    text-align: center;
+
+    @include breakpoint-max(mobile) {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+}

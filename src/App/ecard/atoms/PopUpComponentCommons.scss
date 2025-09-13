@@ -1,0 +1,24 @@
+.pop-up-component {
+  .overlay {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 2;
+  }
+
+  .pop-up-window-close {
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    background: center transparent no-repeat
+      url("./images/close-menu-sidebar-svg.svg");
+    background-size: 24px;
+    border: none;
+    cursor: pointer;
+  }
+}

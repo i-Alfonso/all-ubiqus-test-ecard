@@ -1,0 +1,12 @@
+{
+    "en":{
+        "termsAndConditionsURL":"https://dev.site.ubiqus.me/tos/",
+        "privacyPolicyURL": "https://dev.site.ubiqus.me/privacy-policy/"
+    },
+
+    "es":{
+        "termsAndConditionsURL":"https://dev.site.ubiqus.me/es/tos/",
+    "privacyPolicyURL": "https://dev.site.ubiqus.me/es/privacy-policy/"
+    }
+ 
+}

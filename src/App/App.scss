@@ -1,0 +1,104 @@
+@import "../sass/mixin";
+@import "../sass/variables";
+
+.no-scroll {
+  @include breakpoint-max(mobile) {
+    overflow: hidden;
+  }
+}
+
+@page {
+  margin: 0.5cm;
+}
+
+@media print{
+
+  body *{
+    visibility: hidden;
+  }
+
+  #print, #print *{
+    visibility: visible;
+  }
+
+  #print{
+    left: 0 !important;
+  }
+}
+
+#print{
+  position: fixed;
+  left: -1000px;
+  top: 0;
+}
+
+.App {
+  font-family: $mainFont;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+
+  .placeholder {
+    display: flex;
+    align-items: center;
+    height: 100%;
+
+    img {
+      margin: auto;
+    }
+  }
+}
+
+.component {
+  margin: 5px;
+  margin-left: 15px;
+  margin-right: 15px;
+  z-index: 1;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+#tsparticles {
+  padding: 0;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+
+}

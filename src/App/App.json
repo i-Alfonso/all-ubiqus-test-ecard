@@ -1,0 +1,350 @@
+{
+  "userData": [
+    {
+      "userAlias": "angela",
+      "eCardId": "staticPersonal",
+      "eCardAlias": "MyPersonalECard",
+      "isLightVersion": true,
+      "eCardType": "personal",
+      "backgroundID": "papercraft",
+      "backgroundAttributes":{
+        "field_orientation": "left"
+      },
+      "identity": {
+        "prefix":"Señora",
+        "first_name": "Angela",
+        "middle_name": "T.",
+        "surname": "Farrington"
+      },
+      "organization": {
+        "name": "Ubiqus.me",
+        "data": "Your digital presence online!",
+        "slogan": "Your digital presence online!",
+        "imgURL": "https://via.placeholder.com/100"
+      },
+      "phone": [ 
+        "718 307 5737",
+        "2244-33 3898",
+        "111 233 4444"
+      ],
+      "ecardAddress": {
+        "address": {
+          "address_line1": "64 Alderton St",
+          "dependent_locality": "Queens",
+          "locality": "NY",
+          "postal_code": "11734",
+          "country_code": "US"
+        }
+      },
+      "ecardEmail": {
+        "email": "dona.pelos@hotmail.com"
+      },
+      "Web Site": "https://www.memelas.com.mx",
+      "socialMediaURLs": ["#", "#", "#", "#", "#", "#"],
+      "socialMediaUserName": ["/dona-pelos-66", "@dona_pelos", "@dona_pelos", "donapelos", "donapelos", "donapelos"],
+      "socialMediaTypes":["Facebook","Twitter", "Instagram", "Reddit", "TikTok", "Yelp"],
+
+      "profession": {
+        "professionJobTitle": "Memelera Profesional",
+        "codeRegLicense": "2345323"
+      }
+    },
+    {
+      "userAlias": "angela",
+      "eCardId": "staticPersonalGradient",
+      "eCardAlias": "MyPersonalECardGradient",
+      "isLightVersion": true,
+      "eCardType": "personal",
+      "backgroundID":"gradient",
+      "backgroundAttributes":{
+        "field_orientation": "right",
+        "field_color":[{"color": "#b3e671"}, {"color":"#82a4e3"}, {"color":"#fceca5"}]
+      },
+      "identity": {
+        "first_name": "Angela",
+        "middle_name": "T.",
+        "surname": "Farrington"
+      },
+      "organization": {
+        "name": "Doe Pastries",
+        "data": "Pastries and more",
+        "slogan": "Your pastries for parties!",
+        "imgURL": "https://via.placeholder.com/100"
+      },
+      "phone": [ 
+        "718 307 5737",
+        "2223 34 3898"
+      ],
+      "ecardAddress": {
+        "address": {
+          "address_line1": "64 Alderton St",
+          "dependent_locality": "Queens",
+          "locality": "NY",
+          "postal_code": "11734"
+        }
+      },
+      "ecardEmail": {
+        "email": "dona.pelos@hotmail.com"
+      },
+      "Web Site": "www.memelas.com.mx",
+      "socialMediaURLs": {
+        "Facebook": "#",
+        "Twitter": "#",
+        "Whatsapp": "#",
+        "Instagram": "#",
+        "Linkedin": "#"
+      },
+      "socialMediaUserName": {
+        "Facebook": "/dona-pelos-66",
+        "Twitter": "@dona_pelos",
+        "Whatsapp": "2223-34-3898",
+        "Instagram": "@dona_pelos",
+        "Linkedin": "dona_pelos"
+      },
+      "profession": {
+        "professionJobTitle": "Memelera Profesional",
+        "codeRegLicense": "2345323"
+      }
+    },
+    {
+      "userAlias": "angela",
+      "eCardId": "staticEnterprise",
+      "eCardAlias": "DolciMemela",
+      "isLightVersion": false,
+      "eCardType": "enterprise",
+      "identity": {
+        "first_name": "Angela",
+        "middle_name": "T.",
+        "surname": "Farrington"
+      },
+      "ecardOrganization": {
+        "companyName": "Dolci Memela",
+        "slogan": "Las mejores memelas!"
+      },
+      "ecardLogoImage": {
+        "logo": {
+          "url":"https://via.placeholder.com/200"
+        }
+      },
+      "phone": [ 
+        "718 307 5737",
+        "2223 34 3898"
+      ],
+      "ecardAddress": {
+        "address": {
+          "address_line1": "64 Alderton St",
+          "dependent_locality": "Queens",
+          "locality": "NY",
+          "postal_code": "11734"
+        }
+      },
+      "ecardEmail": {
+        "email": "dona.pelos@hotmail.com"
+      },
+      "Web Site": "www.memelas.com.mx",
+      "socialMediaURLs": {
+        "Facebook": "#",
+        "Twitter": "#",
+        "Whatsapp": "#",
+        "Instagram": "#",
+        "Linkedin": "#"
+      },
+      "socialMediaUserName": {
+        "Facebook": "/dona-pelos-66",
+        "Twitter": "@dona_pelos",
+        "Whatsapp": "2223-34-3898",
+        "Instagram": "@dona_pelos",
+        "Linkedin": "dona_pelos"
+      },
+      "profession": {
+        "professionJobTitle": "Memelera Profesional"
+      }
+    },
+    {
+      "userAlias": "angela",
+      "eCardId": "staticAdvertising",
+      "eCardType": "advertising",
+      "eCardAlias": "advertisingCard",
+      "isLightVersion": false,
+      "identity": {
+        "first_name": "Angela",
+        "middle_name": "T.",
+        "surname": "Farrington"
+      },
+      "ecardOrganization": {
+        "companyName": "Dolci Memela",
+        "slogan": "Las mejores memelas!"
+      },
+      "ecardLogoImage": {
+        "logo": {
+          "url":"https://via.placeholder.com/200"
+        }
+      },
+      "phone": [ 
+        "718 307 5737",
+        "2223 34 3898"
+      ],
+      "ecardAddress": {
+        "address": {
+          "address_line1": "64 Alderton St",
+          "dependent_locality": "Queens",
+          "locality": "NY",
+          "postal_code": "11734"
+        }
+      },
+      "ecardEmail": {
+        "email": "dona.pelos@hotmail.com"
+      },
+      "Web Site": "www.memelas.com.mx",
+      "socialMediaURLs": {
+        "Facebook": "#",
+        "Twitter": "#",
+        "Whatsapp": "#",
+        "Instagram": "#",
+        "Linkedin": "#"
+      },
+      "socialMediaUserName": {
+        "facebook": "/dona-pelos-66",
+        "twitter": "@dona_pelos",
+        "whatsapp": "2223-34-3898",
+        "instagram": "@dona_pelos"
+      },
+      "profession": {
+        "professionJobTitle": "Memelera Profesional"
+      },
+      "ecardCustomText": {
+        "richText":{
+          "value": "<h2><i><b>¡LAS MEJORES MEMELAS DEL MUNDO MUNDIAL!</b></i></h2><p>Una tradición de más de 50 años en el campo de las memelas y las picaditas. Especialidades en:</p><ul className='list'><li>Chicharron</li><li>Cuitlacoche</li><li>Flor de calabaza</li><li>Bisteck con quesillo</li></ul><p>Atendido por su amiga doña pelos</p>"
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "welcome": "Welcome",
+      "footer": {
+        "copyrightNotice": "Ubiqus.me. All rights reserved.",
+        "termsAndConditions": "Terms & Conditions",
+        "privacyPolicy": "Privacy Policy"
+      },
+      "eCard": {
+        "codeRegLicense": "Professional License: "
+      },
+      "sidebar": {
+        "features": {
+          "saveContact": "Save contact to device",
+          "saveToECardHolder": "Save to eCard holder",
+          "print": "Print eCard",
+          "downloadImage": "Download as image",
+          "edit": "Edit eCard",
+          "create": "Create eCard"
+        },
+        "embed":{
+          "embedECard":"Embed eCard",
+          "buttonsTheme":"Buttons theme:",
+          "lightTheme":"Light",
+          "darkTheme":"Dark",
+          "copyPastePrompt":"Copy the following code and paste on a web file to display the card",
+          "copy":"Copy",
+          "copiedToClipboard": "Copied to clipboard!",
+          "iframeError":"Oops... We couldn't generate your code due to:",
+          "iframeIdMissing":"Couldn't find eCard ID...",
+          "iframeTypeMissing":"Couldn't find eCard type...",
+          "iframeButtonThemeMissing":"No button theme found..."
+        }
+      },
+      "header": {
+        "explore": "Explore",
+        "signUpSignIn": "Sign Up/Sign In",
+        "contactUs": "Contact",
+        "aboutUs": "About Us"
+      },
+      "page404": {
+        "headline": "Ooops... Page not found",
+        "explore": "Explore more eCards",
+        "create": "Create an eCard"
+      },
+      "explore": {
+        "search": "Search...",
+        "loadMore": "Load more"
+      },
+      "addons": {
+        "pages": "Pages",
+        "store": "Store",
+        "eCommerce": "e-Commerce",
+        "polls": "Polls",
+        "ads": "Ads",
+        "appointments": "Appointments",
+        "coupons": "Coupons",
+        "stats": "Stats"
+      },
+      "swipeCta":"Swipe to flip"
+    },
+    "es": {
+      "welcome": "Bienvenido",
+      "footer": {
+        "copyrightNotice": "Ubiqus.me. Todos los derechos reservados.",
+        "termsAndConditions": "Términos y condiciones",
+        "privacyPolicy": "Política de privacidad"
+      },
+      "eCard": {
+        "codeRegLicense": "Cédula Prof. "
+      },
+      "sidebar": {
+        "features": {
+          "saveContact": "Guardar contacto al dispositivo",
+          "saveToECardHolder": "Guardar al portatarjetas",
+          "print": "Imprimir eCard",
+          "downloadImage": "Descargar como imagen",
+          "edit": "Editar eCard",
+          "create": "Crear eCard"
+        },
+        "embed":{
+          "embedECard":"Insertar eCard",
+          "buttonsTheme":"Tema de los botones:",
+          "lightTheme":"Claro",
+          "darkTheme":"Oscuro",
+          "copyPastePrompt":"Copia el código debajo y pégalo en un documento web para ver la card",
+          "copy":"Copiar",
+          "copiedToClipboard": "Copiado al portapapeles!",
+          "iframeError":"Ups... No pudimos generar tu código debido a que:",
+          "iframeIdMissing":"No se encontró el ID de la eCard...",
+          "iframeTypeMissing":"No se encontró el tipo de la eCard...",
+          "iframeButtonThemeMissing":"No se encontró el tema de los botones..."
+        }
+      },
+      "header": {
+        "explore": "Explorar",
+        "signUpSignIn": "Registrarse / Iniciar sesión",
+        "contactUs": "Contacto",
+        "aboutUs": "Sobre nosotros"
+      },
+      "page404": {
+        "headline": "Ooops... No encontramos la página",
+        "explore": "Explora más eCards",
+        "create": "Crea una eCard"
+      },
+      "explore": {
+        "search": "Buscar...",
+        "loadMore": "Cargar más"
+      },
+      "addons": {
+        "pages": "Páginas",
+        "store": "Tienda",
+        "eCommerce": "e-Commerce",
+        "polls": "Encuestas",
+        "ads": "Anuncios",
+        "appointments": "Citas",
+        "coupons": "Cupones",
+        "stats": "Estadísticas"
+      },
+      "swipeCta":"Desliza"
+    }
+  },
+  "knownLangs": [
+    "es",
+    "en"
+  ],
+  "loginURL" : "https://ubiqusme.local/user/login"
+
+}

@@ -1,0 +1,12 @@
+{
+    "en":{
+        "ubiqusContactURL": "https://dev.site.ubiqus.me/#contact-us",
+        "ubiqusAboutURL": "https://dev.site.ubiqus.me/#html"
+    },
+
+    "es":{
+        "ubiqusContactURL": "https://dev.site.ubiqus.me/es/#contact-us",
+        "ubiqusAboutURL": "https://dev.site.ubiqus.me/es/#html"
+    }
+ 
+}

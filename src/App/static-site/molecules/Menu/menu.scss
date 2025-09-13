@@ -1,0 +1,87 @@
+@import "../../../../sass/variables";
+@import "../../../../sass/mixin";
+
+.menu {
+  font-family: $mainFont;
+  font-size: $menuFontSize;
+  margin: 0;
+  padding: 0;
+
+  @include breakpoint-max(mobile-big){
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  li {
+    margin: 0;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+
+    a{
+      display: flex;
+      align-items: center;
+    }
+
+    .logo{
+      height: 24px;
+      margin: 8px;
+    }
+
+    &.language-control {
+      padding-left: 0;
+    }
+    
+  }
+  
+
+  .lang-button{
+    margin: 0;
+    padding: 0;
+    font-size: $menuFontSize;
+    @include breakpoint-max(mobile-big){
+      font-size: 24px;
+    }
+
+    &:hover{
+      color: $primaryColor;
+    }
+  }
+
+  .lang-button-img{
+    height: 24px;
+    margin: auto;
+  }
+}
+
+.inline-menu {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    margin: auto;
+  }
+}
+
+.hamburger-menu-icon{
+  img{
+    height: 54px;
+    width: 54px;
+    margin: 0;
+  }
+}
+
+.lang-switcher {
+  background: none;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+
+  option {
+    color: #000;
+  }
+}
